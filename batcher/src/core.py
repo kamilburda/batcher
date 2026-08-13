@@ -1529,8 +1529,28 @@ def _sync_item_name_and_layer_name(layer_batcher):
   try:
     yield
   finally:
-    if layer_batcher.process_names and not layer_batcher.is_preview:
-      layer_batcher.current_item.name = layer_batcher.current_layer.get_name()
+    if not layer_batcher.process_names or layer_batcher.is_preview:
+      return
+
+    current_layer = layer_batcher.current_layer
+
+    if current_layer is None:
+      return
+
+    try:
+      if not current_layer.is_valid():
+        return
+
+      layer_name = current_layer.get_name()
+
+      if layer_name:
+        layer_batcher.current_item.name = layer_name
+
+    except Exception:
+      # GIMP 3.2 may invalidate the layer object after certain
+      # transformations, e.g. Resize Canvas.
+      # Do not replace the existing item name with None.
+      return
 
 
 @contextlib.contextmanager
