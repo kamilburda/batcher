@@ -1,0 +1,3046 @@
+# Simplified Chinese translations for 'batcher' package.
+# Copyright (C) 2026 Kamil Burda
+# This file is distributed under the same license as the 'batcher' package.
+# Translated and updated in 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 'batcher' 1.2.10\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-26 00:00+0000\n"
+"PO-Revision-Date: 2026-08-27 21:30+0800\n"
+"Last-Translator: Bli_Aik\n"
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ../../batcher/batcher.py:84
+msgid "Batch Convert"
+msgstr "批量转换"
+
+#: ../../batcher/batcher.py:112
+msgid "Export Images"
+msgstr "导出图像"
+
+#: ../../batcher/batcher.py:138
+msgid "Export Images (Quick)"
+msgstr "导出图像（快速）"
+
+#: ../../batcher/batcher.py:157
+msgid "Edit and Save Images"
+msgstr "编辑并保存图像"
+
+#: ../../batcher/batcher.py:179
+msgid "Edit and Save Images (Quick)"
+msgstr "编辑并保存图像（快速）"
+
+#: ../../batcher/batcher.py:196
+msgid "Export Layers"
+msgstr "导出图层"
+
+#: ../../batcher/batcher.py:215
+msgid "Export Layers (Quick)"
+msgstr "导出图层（快速）"
+
+#: ../../batcher/batcher.py:232
+msgid "Export Selected Layers"
+msgstr "导出所选图层"
+
+#: ../../batcher/batcher.py:254
+msgid "Edit Layers"
+msgstr "编辑图层"
+
+#: ../../batcher/batcher.py:273
+msgid "Edit Layers (Quick)"
+msgstr "编辑图层（快速）"
+
+#: ../../batcher/batcher.py:290
+msgid "Edit Selected Layers"
+msgstr "编辑所选图层"
+
+#: ../../batcher/batcher.py:466
+msgid "Settings for this plug-in could not be updated to the latest version and must be reset."
+msgstr "此插件的设置无法更新到最新版本，必须重置。"
+
+#: ../../batcher/batcher.py:469
+msgid "If you believe this is an error in the plug-in, you can help fix it by sending a report with the text under the details."
+msgstr "如果您认为这是插件中的错误，可以通过发送包含下方详情文本的报告来帮助修复。"
+
+#: ../../batcher/batcher.py:474
+msgid "Send a report with the text in the details above to one of the following sites"
+msgstr "将上方详情中的文本发送到以下任一网站，以提交报告"
+
+#: ../../batcher/batcher.py:487
+msgid "Settings could not be loaded and had to be reset."
+msgstr "设置无法加载，必须重置。"
+
+#: ../../batcher/batcher.py:489 ../../batcher/batcher.py:510
+msgid "Details: {}"
+msgstr "详情：{}"
+
+#: ../../batcher/batcher.py:500
+msgid "\"{}\" is not a valid file with settings"
+msgstr "\"{}\" 不是有效的设置文件"
+
+#: ../../batcher/batcher.py:507
+msgid "Failed to import settings from file \"{}\"."
+msgstr "从文件 \"{}\" 导入设置失败。"
+
+#: ../../batcher/batcher.py:543
+msgid "_Batch Convert..."
+msgstr "批量转换(_B)..."
+
+#: ../../batcher/batcher.py:548
+msgid "Batch-process image files"
+msgstr "批量处理图像文件"
+
+#: ../../batcher/batcher.py:549
+msgid "This procedure performs batch conversion of image files to the specified file format, optionally applying arbitrary procedures to each item and ignoring items according to the specified conditions."
+msgstr "此过程将图像文件批量转换为指定的文件格式，可选择对每个项目应用任意过程，并根据指定条件忽略某些项目。"
+
+#: ../../batcher/batcher.py:561
+msgid "E_xport Images..."
+msgstr "导出图像(_X)..."
+
+#: ../../batcher/batcher.py:565
+msgid "Exports images opened in GIMP"
+msgstr "导出已在 GIMP 中打开的图像"
+
+#: ../../batcher/batcher.py:574
+msgid "E_xport Images (Quick)"
+msgstr "导出图像(_X)（快速）"
+
+#: ../../batcher/batcher.py:578
+msgid "Quickly export images opened in GIMP"
+msgstr "快速导出已在 GIMP 中打开的图像"
+
+#: ../../batcher/batcher.py:587
+msgid "E_dit and Save Images..."
+msgstr "编辑并保存图像(_D)..."
+
+#: ../../batcher/batcher.py:591
+msgid "Edits and saves images opened in GIMP as XCF"
+msgstr "编辑并将已在 GIMP 中打开的图像保存为 XCF"
+
+#: ../../batcher/batcher.py:600
+msgid "E_dit and Save Images (Quick)"
+msgstr "编辑并保存图像(_D)（快速）"
+
+#: ../../batcher/batcher.py:604
+msgid "Edits and saves images opened in GIMP as XCF instantly"
+msgstr "即时编辑并将已在 GIMP 中打开的图像保存为 XCF"
+
+#: ../../batcher/batcher.py:612
+msgid "E_xport Layers..."
+msgstr "导出图层(_X)..."
+
+#: ../../batcher/batcher.py:619
+msgid "Export layers as separate images"
+msgstr "将图层导出为独立的图像"
+
+#: ../../batcher/batcher.py:626
+msgid "E_xport Layers (Quick)"
+msgstr "导出图层(_X)（快速）"
+
+#: ../../batcher/batcher.py:633
+msgid "Quickly export layers as separate images"
+msgstr "快速将图层导出为独立的图像"
+
+#: ../../batcher/batcher.py:640
+msgid "E_xport Selected Layers"
+msgstr "导出所选图层(_X)"
+
+#: ../../batcher/batcher.py:646
+msgid "Quickly export selected layers as separate images"
+msgstr "快速将所选图层导出为独立的图像"
+
+#: ../../batcher/batcher.py:654
+msgid "E_dit Layers..."
+msgstr "编辑图层(_D)..."
+
+#: ../../batcher/batcher.py:661
+msgid "Batch-edit layers"
+msgstr "批量编辑图层"
+
+#: ../../batcher/batcher.py:668
+msgid "E_dit Layers (Quick)"
+msgstr "编辑图层(_D)（快速）"
+
+#: ../../batcher/batcher.py:675
+msgid "Batch-edit layers instantly"
+msgstr "即时批量编辑图层"
+
+#: ../../batcher/batcher.py:682
+msgid "E_dit Selected Layers"
+msgstr "编辑所选图层(_D)"
+
+#: ../../batcher/batcher.py:688
+msgid "Batch-edit selected layers instantly"
+msgstr "即时批量编辑所选图层"
+
+#: ../../batcher/config/config.py:14 ../../batcher/config/config_dev.py:14
+msgid "Batcher"
+msgstr "Batcher"
+
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:120
+msgid "Align and Offset"
+msgstr "对齐与偏移"
+
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:121
+#: ../../batcher/src/builtin_actions/_crop.py:460
+#: ../../batcher/src/builtin_actions/_flip.py:46
+#: ../../batcher/src/builtin_actions/_flip.py:70
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:588
+#: ../../batcher/src/builtin_actions/_rotate.py:310
+#: ../../batcher/src/builtin_actions/_scale.py:559
+msgid "Resize and Transform"
+msgstr "调整大小与变换"
+
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:123
+msgid "Aligns layer(s) with the image or another layer.\n\nYou may specify additional offsets after the alignment is applied."
+msgstr "将图层与图像或其他图层对齐。\n\n对齐后您还可以指定额外的偏移量。"
+
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:133
+msgid "Layers to align"
+msgstr "要对齐的图层"
+
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:139
+#: ../../batcher/src/update/_handlers/update_1_1.py:311
+msgid "Object to align layers with"
+msgstr "用于对齐图层的对象"
+
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:146
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:158
+msgid "Keep"
+msgstr "保持"
+
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:147
+#: ../../batcher/src/builtin_actions/_crop.py:555
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:693
+#: ../../batcher/src/builtin_actions/_utils.py:82
+#: ../../batcher/src/update/_handlers/update_1_1.py:521
+#: ../../batcher/src/update/_handlers/update_1_1.py:561
+msgid "Left"
+msgstr "左"
+
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:148
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:160
+#: ../../batcher/src/builtin_actions/_crop.py:634
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:771
+#: ../../batcher/src/builtin_actions/_scale.py:668
+#: ../../batcher/src/builtin_actions/_utils.py:83
+#: ../../batcher/src/update/_handlers/update_1_1.py:256
+#: ../../batcher/src/update/_handlers/update_1_1.py:562
+#: ../../batcher/src/update/_handlers/update_1_1.py:652
+msgid "Center"
+msgstr "居中"
+
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:149
+#: ../../batcher/src/builtin_actions/_crop.py:572
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:709
+#: ../../batcher/src/builtin_actions/_utils.py:84
+#: ../../batcher/src/update/_handlers/update_1_1.py:550
+#: ../../batcher/src/update/_handlers/update_1_1.py:563
+msgid "Right"
+msgstr "右"
+
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:151
+msgid "Horizontal alignment"
+msgstr "水平对齐"
+
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:159
+#: ../../batcher/src/builtin_actions/_crop.py:521
+#: ../../batcher/src/builtin_actions/_misc.py:207
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:661
+#: ../../batcher/src/builtin_actions/_utils.py:80
+#: ../../batcher/src/update/_handlers/update_1_1.py:463
+#: ../../batcher/src/update/_handlers/update_1_1.py:559
+msgid "Top"
+msgstr "顶"
+
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:161
+#: ../../batcher/src/builtin_actions/_crop.py:538
+#: ../../batcher/src/builtin_actions/_misc.py:208
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:677
+#: ../../batcher/src/builtin_actions/_utils.py:86
+#: ../../batcher/src/update/_handlers/update_1_1.py:492
+#: ../../batcher/src/update/_handlers/update_1_1.py:565
+msgid "Bottom"
+msgstr "底"
+
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:163
+msgid "Vertical alignment"
+msgstr "垂直对齐"
+
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:179
+msgid "Additional X-offset"
+msgstr "额外 X 偏移"
+
+#: ../../batcher/src/builtin_actions/_align_and_offset.py:195
+msgid "Additional Y-offset"
+msgstr "额外 Y 偏移"
+
+#: ../../batcher/src/builtin_actions/_apply_group_layer_appearance.py:184
+msgid "If unchecked, the current layer is turned into a group layer. Subsequent actions may fail if they invoke plug-ins or destructive layer effects."
+msgstr "如果未勾选，当前图层将转换为组图层。如果后续操作调用插件或破坏性图层效果，可能会失败。"
+
+#: ../../batcher/src/builtin_actions/_apply_group_layer_appearance.py:194
+msgid "Apply Group Layer Appearance"
+msgstr "应用组图层外观"
+
+#: ../../batcher/src/builtin_actions/_apply_group_layer_appearance.py:195
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:795
+#: ../../batcher/src/builtin_actions/_misc.py:190
+#: ../../batcher/src/builtin_actions/_misc.py:220
+#: ../../batcher/src/builtin_actions/_misc.py:246
+#: ../../batcher/src/builtin_actions/_misc.py:262
+#: ../../batcher/src/builtin_actions/_misc.py:285
+#: ../../batcher/src/update/_handlers/update_0_4.py:13
+#: ../../batcher/src/update/_handlers/update_0_4.py:37
+msgid "Layers and Composition"
+msgstr "图层与合成"
+
+#: ../../batcher/src/builtin_actions/_apply_group_layer_appearance.py:197
+msgid "Applies attributes (filters, opacity, mode, ...) from all parent group layers to the current layer to match its appearance in GIMP."
+msgstr "将来自所有父级组图层的属性（滤镜、不透明度、模式等）应用到当前图层，以匹配其在 GIMP 中的外观。"
+
+#: ../../batcher/src/builtin_actions/_apply_group_layer_appearance.py:204
+msgid "Apply filters (layer effects)"
+msgstr "应用滤镜（图层效果）"
+
+#: ../../batcher/src/builtin_actions/_apply_group_layer_appearance.py:210
+msgid "Apply layer modes"
+msgstr "应用图层模式"
+
+#: ../../batcher/src/builtin_actions/_apply_group_layer_appearance.py:216
+msgid "Apply opacity"
+msgstr "应用不透明度"
+
+#: ../../batcher/src/builtin_actions/_apply_group_layer_appearance.py:222
+msgid "Apply layer masks"
+msgstr "应用图层蒙版"
+
+#: ../../batcher/src/builtin_actions/_apply_group_layer_appearance.py:228
+msgid "Apply blend space"
+msgstr "应用混合空间"
+
+#: ../../batcher/src/builtin_actions/_apply_group_layer_appearance.py:234
+msgid "Apply composite mode"
+msgstr "应用合成模式"
+
+#: ../../batcher/src/builtin_actions/_apply_group_layer_appearance.py:240
+msgid "Apply composite space"
+msgstr "应用合成空间"
+
+#: ../../batcher/src/builtin_actions/_apply_group_layer_appearance.py:246
+msgid "Merge groups with layer"
+msgstr "将组与图层合并"
+
+#: ../../batcher/src/builtin_actions/_color.py:292
+msgid "Preset file not specified."
+msgstr "未指定预设文件。"
+
+#: ../../batcher/src/builtin_actions/_color.py:319
+msgid "Only presets with the linear mode are supported for GIMP versions earlier than 3.2. Upgrade to GIMP 3.2 or later if you need to use presets with modes other than linear."
+msgstr "对于早于 3.2 的 GIMP 版本，仅支持线性模式的预设。如果您需要使用非线性模式的预设，请升级到 GIMP 3.2 或更高版本。"
+
+#: ../../batcher/src/builtin_actions/_color.py:908
+msgid "Due to a technical limitation, non-default blend mode or opacity values below 100 may not produce the same results as the corresponding tool in GIMP."
+msgstr "由于技术限制，非默认混合模式或低于 100 的不透明度值可能无法与 GIMP 中对应工具产生相同的结果。"
+
+#: ../../batcher/src/builtin_actions/_color.py:979
+msgid "Brightness-Contrast"
+msgstr "亮度-对比度"
+
+#: ../../batcher/src/builtin_actions/_color.py:980
+#: ../../batcher/src/builtin_actions/_color.py:1053
+#: ../../batcher/src/builtin_actions/_color.py:1221
+#: ../../batcher/src/builtin_actions/_color.py:1300
+#: ../../batcher/src/builtin_actions/_color.py:1357
+#: ../../batcher/src/builtin_actions/_color.py:1414
+#: ../../batcher/src/builtin_actions/_color.py:1436
+#: ../../batcher/src/builtin_actions/_color.py:1452
+#: ../../batcher/src/builtin_actions/_color.py:1506
+#: ../../batcher/src/builtin_actions/_color.py:1522
+msgid "Colors"
+msgstr "颜色"
+
+#: ../../batcher/src/builtin_actions/_color.py:987
+#: ../../batcher/src/builtin_actions/_color.py:1063
+#: ../../batcher/src/builtin_actions/_color.py:1231
+#: ../../batcher/src/builtin_actions/_color.py:1313
+#: ../../batcher/src/builtin_actions/_color.py:1370
+#: ../../batcher/src/builtin_actions/_color.py:1421
+#: ../../batcher/src/builtin_actions/_color.py:1443
+#: ../../batcher/src/builtin_actions/_color.py:1459
+#: ../../batcher/src/builtin_actions/_color.py:1513
+#: ../../batcher/src/builtin_actions/_color.py:1529
+#: ../../batcher/src/builtin_actions/_misc.py:197
+#: ../../batcher/src/builtin_actions/_misc.py:253
+#: ../../batcher/src/builtin_conditions.py:288
+#: ../../batcher/src/builtin_conditions.py:296
+#: ../../batcher/src/builtin_conditions.py:305
+#: ../../batcher/src/builtin_conditions.py:314
+#: ../../batcher/src/builtin_conditions.py:323
+#: ../../batcher/src/builtin_conditions.py:344
+#: ../../batcher/src/builtin_conditions.py:365
+#: ../../batcher/src/update/_handlers/update_0_4.py:62
+#: ../../batcher/src/update/_handlers/update_0_4.py:87
+msgid "Layer"
+msgstr "图层"
+
+#: ../../batcher/src/builtin_actions/_color.py:993
+msgid "Brightness"
+msgstr "亮度"
+
+#: ../../batcher/src/builtin_actions/_color.py:1001
+msgid "Contrast"
+msgstr "对比度"
+
+#: ../../batcher/src/builtin_actions/_color.py:1013
+msgid "GEGL"
+msgstr "GEGL"
+
+#: ../../batcher/src/builtin_actions/_color.py:1014
+msgid "GIMP"
+msgstr "GIMP"
+
+#: ../../batcher/src/builtin_actions/_color.py:1016
+msgid "Filter"
+msgstr "滤镜"
+
+#: ../../batcher/src/builtin_actions/_color.py:1023
+#: ../../batcher/src/builtin_actions/_color.py:1190
+#: ../../batcher/src/builtin_actions/_color.py:1269
+#: ../../batcher/src/builtin_actions/_color.py:1327
+#: ../../batcher/src/builtin_actions/_color.py:1384
+#: ../../batcher/src/builtin_actions/_color.py:1477
+#: ../../batcher/src/update/_handlers/update_1_2_2.py:35
+msgid "Apply non-destructively"
+msgstr "以非破坏性方式应用"
+
+#: ../../batcher/src/builtin_actions/_color.py:1030
+#: ../../batcher/src/builtin_actions/_color.py:1197
+#: ../../batcher/src/builtin_actions/_color.py:1276
+#: ../../batcher/src/builtin_actions/_color.py:1334
+#: ../../batcher/src/builtin_actions/_color.py:1391
+#: ../../batcher/src/builtin_actions/_color.py:1484
+#: ../../batcher/src/pypdb.py:465 ../../batcher/src/pypdb.py:466
+#: ../../batcher/src/update/_handlers/update_1_2_2.py:48
+msgid "Blend mode"
+msgstr "混合模式"
+
+#: ../../batcher/src/builtin_actions/_color.py:1043
+#: ../../batcher/src/builtin_actions/_color.py:1210
+#: ../../batcher/src/builtin_actions/_color.py:1289
+#: ../../batcher/src/builtin_actions/_color.py:1347
+#: ../../batcher/src/builtin_actions/_color.py:1404
+#: ../../batcher/src/builtin_actions/_color.py:1497
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:925
+#: ../../batcher/src/pypdb.py:472
+#: ../../batcher/src/update/_handlers/update_1_2_2.py:62
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:240
+msgid "Opacity"
+msgstr "不透明度"
+
+#: ../../batcher/src/builtin_actions/_color.py:1052
+msgid "Color Balance"
+msgstr "色彩平衡"
+
+#: ../../batcher/src/builtin_actions/_color.py:1055
+msgid "Applies the Colors → Color Balance tool. You may load a preset file saved with this tool."
+msgstr "应用 颜色 → 色彩平衡 工具。您可以加载使用此工具保存的预设文件。"
+
+#: ../../batcher/src/builtin_actions/_color.py:1070
+#: ../../batcher/src/builtin_actions/_color.py:1238
+msgid "Range"
+msgstr "范围"
+
+#: ../../batcher/src/builtin_actions/_color.py:1078
+#: ../../batcher/src/builtin_actions/_color.py:1114
+#: ../../batcher/src/builtin_actions/_color.py:1150
+msgid "Cyan-red"
+msgstr "青色-红色"
+
+#: ../../batcher/src/builtin_actions/_color.py:1090
+#: ../../batcher/src/builtin_actions/_color.py:1126
+#: ../../batcher/src/builtin_actions/_color.py:1162
+msgid "Magenta-green"
+msgstr "洋红-绿色"
+
+#: ../../batcher/src/builtin_actions/_color.py:1102
+#: ../../batcher/src/builtin_actions/_color.py:1138
+#: ../../batcher/src/builtin_actions/_color.py:1174
+msgid "Yellow-blue"
+msgstr "黄色-蓝色"
+
+#: ../../batcher/src/builtin_actions/_color.py:1184
+msgid "Preserve luminosity"
+msgstr "保持亮度"
+
+#: ../../batcher/src/builtin_actions/_color.py:1220
+msgid "Hue-Saturation"
+msgstr "色相-饱和度"
+
+#: ../../batcher/src/builtin_actions/_color.py:1223
+msgid "Applies the Colors → Hue-Saturation tool. You may load a preset file saved with this tool."
+msgstr "应用 颜色 → 色相-饱和度 工具。您可以加载使用此工具保存的预设文件。"
+
+#: ../../batcher/src/builtin_actions/_color.py:1255
+msgid "Hue"
+msgstr "色相"
+
+#: ../../batcher/src/builtin_actions/_color.py:1255
+msgid "Saturation"
+msgstr "饱和度"
+
+#: ../../batcher/src/builtin_actions/_color.py:1255
+msgid "Lightness"
+msgstr "明度"
+
+#: ../../batcher/src/builtin_actions/_color.py:1263
+msgid "Overlap"
+msgstr "重叠"
+
+#: ../../batcher/src/builtin_actions/_color.py:1299
+msgid "Levels"
+msgstr "色阶"
+
+#: ../../batcher/src/builtin_actions/_color.py:1302
+msgid "Applies levels using a preset file saved in GIMP or Photoshop (.alv file).\n\nTo obtain a preset file in GIMP, go to Colors → Levels and <a href=\"https://docs.gimp.org/en/gimp-colors-menu.html#colors-common-features\">export the settings</a>."
+msgstr "使用在 GIMP 或 Photoshop 中保存的预设文件（.alv 文件）应用色阶。\n\n若要在 GIMP 中获得预设文件，请前往 颜色 → 色阶 并<a href=\"https://docs.gimp.org/en/gimp-colors-menu.html#colors-common-features\">导出设置</a>。"
+
+#: ../../batcher/src/builtin_actions/_color.py:1320
+#: ../../batcher/src/builtin_actions/_color.py:1377
+msgid "Preset file"
+msgstr "预设文件"
+
+#: ../../batcher/src/builtin_actions/_color.py:1356
+msgid "Curves"
+msgstr "曲线"
+
+#: ../../batcher/src/builtin_actions/_color.py:1359
+msgid "Applies curves using a preset file saved in GIMP or Photoshop (.acv file).\n\nTo obtain a preset file in GIMP, go to Colors → Curves and <a href=\"https://docs.gimp.org/en/gimp-colors-menu.html#colors-common-features\">export the settings</a>."
+msgstr "使用在 GIMP 或 Photoshop 中保存的预设文件（.acv 文件）应用曲线。\n\n若要在 GIMP 中获得预设文件，请前往 颜色 → 曲线 并<a href=\"https://docs.gimp.org/en/gimp-colors-menu.html#colors-common-features\">导出设置</a>。"
+
+#: ../../batcher/src/builtin_actions/_color.py:1413
+msgid "Equalize"
+msgstr "均衡化"
+
+#: ../../batcher/src/builtin_actions/_color.py:1414
+#: ../../batcher/src/builtin_actions/_color.py:1436
+#: ../../batcher/src/builtin_actions/_color.py:1452
+#: ../../batcher/src/builtin_actions/_color.py:1506
+#: ../../batcher/src/builtin_actions/_color.py:1522
+msgid "Auto"
+msgstr "自动"
+
+#: ../../batcher/src/builtin_actions/_color.py:1427
+msgid "Mask only"
+msgstr "仅蒙版"
+
+#: ../../batcher/src/builtin_actions/_color.py:1435
+msgid "White Balance"
+msgstr "白平衡"
+
+#: ../../batcher/src/builtin_actions/_color.py:1451
+msgid "Stretch Contrast"
+msgstr "拉伸对比度"
+
+#: ../../batcher/src/builtin_actions/_color.py:1465
+msgid "Keep colors"
+msgstr "保留颜色"
+
+#: ../../batcher/src/builtin_actions/_color.py:1471
+msgid "Non-linear components"
+msgstr "非线性分量"
+
+#: ../../batcher/src/builtin_actions/_color.py:1505
+msgid "Stretch Contrast HSV"
+msgstr "拉伸对比度（HSV）"
+
+#: ../../batcher/src/builtin_actions/_color.py:1521
+msgid "Color Enhance"
+msgstr "色彩增强"
+
+#: ../../batcher/src/builtin_actions/_crop.py:449
+msgid "Crop to Remove Empty Borders"
+msgstr "裁剪以移除空白边框"
+
+#: ../../batcher/src/builtin_actions/_crop.py:459
+msgid "Crop"
+msgstr "裁剪"
+
+#: ../../batcher/src/builtin_actions/_crop.py:468
+#: ../../batcher/src/builtin_actions/_flip.py:53
+#: ../../batcher/src/builtin_actions/_flip.py:77
+#: ../../batcher/src/builtin_actions/_misc.py:293
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:597
+#: ../../batcher/src/builtin_actions/_rotate.py:318
+#: ../../batcher/src/builtin_actions/_scale.py:567
+#: ../../batcher/src/update/_handlers/update_1_1.py:122
+#: ../../batcher/src/update/_handlers/update_1_1.py:370
+msgid "Apply to (image or layer):"
+msgstr "应用于（图像或图层）："
+
+#: ../../batcher/src/builtin_actions/_crop.py:475
+msgid "Crop from Edges"
+msgstr "从边缘裁剪"
+
+#: ../../batcher/src/builtin_actions/_crop.py:476
+msgid "Crop from Position"
+msgstr "从位置裁剪"
+
+#: ../../batcher/src/builtin_actions/_crop.py:477
+msgid "Crop to Aspect Ratio"
+msgstr "裁剪为宽高比"
+
+#: ../../batcher/src/builtin_actions/_crop.py:478
+msgid "Crop to Area"
+msgstr "裁剪到区域"
+
+#: ../../batcher/src/builtin_actions/_crop.py:479
+msgid "Remove Empty Borders"
+msgstr "移除空白边框"
+
+#: ../../batcher/src/builtin_actions/_crop.py:481
+msgid "How to crop"
+msgstr "如何裁剪"
+
+#: ../../batcher/src/builtin_actions/_crop.py:487
+msgid "Crop by the same amount from each side"
+msgstr "从每一侧按相同数量裁剪"
+
+#: ../../batcher/src/builtin_actions/_crop.py:504
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:645
+#: ../../batcher/src/update/_handlers/update_1_1.py:434
+msgid "Amount"
+msgstr "数量"
+
+#: ../../batcher/src/builtin_actions/_crop.py:579
+#: ../../batcher/src/builtin_actions/_crop.py:638
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:973
+#: ../../batcher/src/builtin_actions/_misc.py:203
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:716
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:775
+#: ../../batcher/src/builtin_actions/_scale.py:672
+#: ../../batcher/src/update/_handlers/update_1_1.py:260
+#: ../../batcher/src/update/_handlers/update_1_1.py:568
+#: ../../batcher/src/update/_handlers/update_1_1.py:656
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:298
+msgid "Position"
+msgstr "位置"
+
+#: ../../batcher/src/builtin_actions/_crop.py:596
+#: ../../batcher/src/builtin_actions/_crop.py:706
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:733
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:840
+#: ../../batcher/src/builtin_actions/_scale.py:597
+#: ../../batcher/src/placeholders.py:238
+#: ../../batcher/src/update/_handlers/update_1_1.py:598
+#: ../../batcher/src/update/_handlers/update_1_1.py:773
+msgid "Width"
+msgstr "宽度"
+
+#: ../../batcher/src/builtin_actions/_crop.py:614
+#: ../../batcher/src/builtin_actions/_crop.py:724
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:751
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:858
+#: ../../batcher/src/builtin_actions/_scale.py:615
+#: ../../batcher/src/placeholders.py:239
+#: ../../batcher/src/update/_handlers/update_1_1.py:628
+#: ../../batcher/src/update/_handlers/update_1_1.py:803
+msgid "Height"
+msgstr "高度"
+
+#: ../../batcher/src/builtin_actions/_crop.py:626
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:763
+#: ../../batcher/src/update/_handlers/update_1_1.py:643
+msgid "Aspect ratio (width:height)"
+msgstr "宽高比（宽:高）"
+
+#: ../../batcher/src/builtin_actions/_crop.py:633
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:770
+#: ../../batcher/src/builtin_actions/_scale.py:667
+#: ../../batcher/src/update/_handlers/update_1_1.py:255
+#: ../../batcher/src/update/_handlers/update_1_1.py:651
+msgid "Start"
+msgstr "起始"
+
+#: ../../batcher/src/builtin_actions/_crop.py:635
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:772
+#: ../../batcher/src/builtin_actions/_scale.py:669
+#: ../../batcher/src/update/_handlers/update_1_1.py:257
+#: ../../batcher/src/update/_handlers/update_1_1.py:653
+msgid "End"
+msgstr "结尾"
+
+#: ../../batcher/src/builtin_actions/_crop.py:636
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:773
+#: ../../batcher/src/builtin_actions/_rotate.py:328
+#: ../../batcher/src/builtin_actions/_scale.py:670
+#: ../../batcher/src/update/_handlers/update_1_1.py:258
+#: ../../batcher/src/update/_handlers/update_1_1.py:654
+msgid "Custom"
+msgstr "自定义"
+
+#: ../../batcher/src/builtin_actions/_crop.py:655
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:791
+#: ../../batcher/src/builtin_actions/_scale.py:689
+#: ../../batcher/src/update/_handlers/update_1_1.py:288
+#: ../../batcher/src/update/_handlers/update_1_1.py:685
+msgid "Custom start position"
+msgstr "自定义起始位置"
+
+#: ../../batcher/src/builtin_actions/_crop.py:672
+msgid "Start X"
+msgstr "起始 X"
+
+#: ../../batcher/src/builtin_actions/_crop.py:689
+msgid "Start Y"
+msgstr "起始 Y"
+
+#: ../../batcher/src/builtin_actions/_export.py:48
+msgid "Rename new file"
+msgstr "重命名新文件"
+
+#: ../../batcher/src/builtin_actions/_export.py:49
+msgid "Rename existing file"
+msgstr "重命名现有文件"
+
+#: ../../batcher/src/builtin_actions/_export.py:50
+msgid "Skip this file"
+msgstr "跳过此文件"
+
+#: ../../batcher/src/builtin_actions/_export.py:51
+msgid "Replace existing file"
+msgstr "替换现有文件"
+
+#: ../../batcher/src/builtin_actions/_export.py:433
+msgid "Overwriting will permanently replace the original image."
+msgstr "覆盖将永久替换原始图像。"
+
+#: ../../batcher/src/builtin_actions/_export.py:471
+#: ../../batcher/src/builtin_actions/_export.py:604
+#: ../../batcher/src/builtin_actions/_import.py:73
+msgid "Canceled"
+msgstr "已取消"
+
+#: ../../batcher/src/builtin_actions/_export.py:474
+#: ../../batcher/src/builtin_actions/_export.py:476
+msgid "Saving \"{}\""
+msgstr "正在保存 \"{}\""
+
+#: ../../batcher/src/builtin_actions/_export.py:511
+msgid "Skipping \"{}\""
+msgstr "正在跳过 \"{}\""
+
+#: ../../batcher/src/builtin_actions/_export.py:832
+msgid "Export As {}"
+msgstr "导出为 {}"
+
+#: ../../batcher/src/builtin_actions/_export.py:834
+msgid "Also Export As {}"
+msgstr "同时导出为 {}"
+
+#: ../../batcher/src/builtin_actions/_export.py:841
+msgid "Ask"
+msgstr "询问"
+
+#: ../../batcher/src/builtin_actions/_export.py:848
+msgid "Also Export As..."
+msgstr "同时导出为..."
+
+#: ../../batcher/src/builtin_actions/_export.py:849
+#: ../../batcher/src/builtin_actions/_import.py:120
+#: ../../batcher/src/builtin_actions/_misc.py:317
+#: ../../batcher/src/builtin_actions/_remove_folder_structure.py:46
+#: ../../batcher/src/builtin_actions/_remove_folder_structure.py:54
+#: ../../batcher/src/builtin_actions/_rename.py:135
+#: ../../batcher/src/builtin_actions/_rename.py:166
+#: ../../batcher/src/builtin_actions/_rename.py:185
+#: ../../batcher/src/builtin_actions/_rename.py:210
+#: ../../batcher/src/builtin_actions/_rename.py:241
+#: ../../batcher/src/builtin_actions/_save.py:180
+msgid "File and Naming"
+msgstr "文件与命名"
+
+#: ../../batcher/src/builtin_actions/_export.py:850
+msgid "Exports an image to another file format."
+msgstr "将图像导出为另一种文件格式。"
+
+#: ../../batcher/src/builtin_actions/_export.py:858
+#: ../../batcher/src/builtin_actions/_save.py:191
+#: ../../batcher/src/plugin_settings.py:76
+#: ../../batcher/src/plugin_settings.py:242
+#: ../../batcher/src/plugin_settings.py:508 ../../batcher/src/renamer.py:802
+msgid "Output folder"
+msgstr "输出文件夹"
+
+#: ../../batcher/src/builtin_actions/_export.py:867
+#: ../../batcher/src/plugin_settings.py:67
+#: ../../batcher/src/plugin_settings.py:233
+#: ../../batcher/src/plugin_settings.py:499
+msgid "File extension"
+msgstr "文件扩展名"
+
+#: ../../batcher/src/builtin_actions/_export.py:877
+msgid "Interactively"
+msgstr "交互式"
+
+#: ../../batcher/src/builtin_actions/_export.py:878
+msgid "Use options below"
+msgstr "使用下方选项"
+
+#: ../../batcher/src/builtin_actions/_export.py:880
+msgid "How to adjust file format options:"
+msgstr "如何调整文件格式选项："
+
+#: ../../batcher/src/builtin_actions/_export.py:882
+msgid "Native dialogs usually allow you to adjust more options such as image metadata, while adjusting options in place is more convenient as no extra dialog is displayed before the export."
+msgstr "原生对话框通常允许您调整更多选项（如图像元数据），而就地调整选项更便捷，因为在导出前不会显示额外的对话框。"
+
+#: ../../batcher/src/builtin_actions/_export.py:892
+#: ../../batcher/src/builtin_actions/_import.py:140
+msgid "File format options"
+msgstr "文件格式选项"
+
+#: ../../batcher/src/builtin_actions/_export.py:899
+msgid "If a file already exists:"
+msgstr "如果文件已存在："
+
+#: ../../batcher/src/builtin_actions/_export.py:906
+msgid "For each image"
+msgstr "对每个图像"
+
+#: ../../batcher/src/builtin_actions/_export.py:908
+msgid "For each top-level image or folder"
+msgstr "对每个顶层图像或文件夹"
+
+#: ../../batcher/src/builtin_actions/_export.py:909
+#: ../../batcher/src/builtin_actions/_export.py:993
+#: ../../batcher/src/builtin_actions/_export.py:1011
+msgid "As a single image"
+msgstr "作为单个图像"
+
+#: ../../batcher/src/builtin_actions/_export.py:911
+msgid "Perform export:"
+msgstr "执行导出："
+
+#: ../../batcher/src/builtin_actions/_export.py:916
+#: ../../batcher/src/path/validators.py:138 ../../batcher/src/renamer.py:321
+msgid "Untitled"
+msgstr "未命名"
+
+#: ../../batcher/src/builtin_actions/_export.py:917
+#: ../../batcher/src/builtin_actions/_rename.py:143
+#: ../../batcher/src/builtin_actions/_rename.py:174
+#: ../../batcher/src/builtin_actions/_rename.py:193
+#: ../../batcher/src/plugin_settings.py:82
+#: ../../batcher/src/plugin_settings.py:248
+msgid "Image filename pattern"
+msgstr "图像文件名模式"
+
+#: ../../batcher/src/builtin_actions/_export.py:925
+#: ../../batcher/src/update/_handlers/update_1_2_8.py:70
+msgid "Keep layers"
+msgstr "保留图层"
+
+#: ../../batcher/src/builtin_actions/_export.py:926
+#: ../../batcher/src/update/_handlers/update_1_2_8.py:71
+msgid "Merge and add alpha"
+msgstr "合并并添加 Alpha"
+
+#: ../../batcher/src/builtin_actions/_export.py:927
+#: ../../batcher/src/update/_handlers/update_1_2_8.py:72
+msgid "Merge and remove alpha"
+msgstr "合并并移除 Alpha"
+
+#: ../../batcher/src/builtin_actions/_export.py:929
+#: ../../batcher/src/update/_handlers/update_1_2_8.py:74
+msgid "Layer handling"
+msgstr "图层处理"
+
+#: ../../batcher/src/builtin_actions/_export.py:936
+#: ../../batcher/src/builtin_actions/_misc.py:306
+#: ../../batcher/src/update/_handlers/update_1_2_8.py:59
+msgid "Background color"
+msgstr "背景颜色"
+
+#: ../../batcher/src/builtin_actions/_export.py:942
+msgid "Use original file extension"
+msgstr "使用原始文件扩展名"
+
+#: ../../batcher/src/builtin_actions/_export.py:948
+msgid "Convert file extension to lowercase"
+msgstr "将文件扩展名转换为小写"
+
+#: ../../batcher/src/builtin_actions/_export.py:954
+msgid "Use original modification date"
+msgstr "使用原始修改日期"
+
+#: ../../batcher/src/builtin_actions/_export.py:960
+#: ../../batcher/src/update/_handlers/update_1_2.py:116
+msgid "Rotate or flip image based on Exif metadata"
+msgstr "根据 Exif 元数据旋转或翻转图像"
+
+#: ../../batcher/src/builtin_actions/_export.py:978
+#: ../../batcher/src/builtin_actions/_export.py:1003
+msgid "Export"
+msgstr "导出"
+
+#: ../../batcher/src/builtin_actions/_export.py:979
+msgid "Exports an image to the specified file format."
+msgstr "将图像导出到指定的文件格式。"
+
+#: ../../batcher/src/builtin_actions/_export.py:986
+msgid "Exports a layer to another file format."
+msgstr "将图层导出为另一种文件格式。"
+
+#: ../../batcher/src/builtin_actions/_export.py:990
+#: ../../batcher/src/builtin_actions/_export.py:1008
+msgid "For each layer"
+msgstr "对每个图层"
+
+#: ../../batcher/src/builtin_actions/_export.py:992
+#: ../../batcher/src/builtin_actions/_export.py:1010
+msgid "For each top-level layer or group"
+msgstr "对每个顶层图层或组"
+
+#: ../../batcher/src/builtin_actions/_export.py:997
+#: ../../batcher/src/builtin_actions/_export.py:1015
+msgid "Use file extension in layer name"
+msgstr "在图层名中使用文件扩展名"
+
+#: ../../batcher/src/builtin_actions/_export.py:1004
+msgid "Exports a layer to the specified file format."
+msgstr "将图层导出到指定的文件格式。"
+
+#: ../../batcher/src/builtin_actions/_flip.py:45
+msgid "Flip Horizontally"
+msgstr "水平翻转"
+
+#: ../../batcher/src/builtin_actions/_flip.py:69
+msgid "Flip Vertically"
+msgstr "垂直翻转"
+
+#: ../../batcher/src/builtin_actions/_gmic_filter.py:40
+msgid "G'MIC Filter: {}"
+msgstr "G'MIC 滤镜：{}"
+
+#: ../../batcher/src/builtin_actions/_gmic_filter.py:42
+#: ../../batcher/src/builtin_actions/_gmic_filter.py:48
+msgid "G'MIC Filter"
+msgstr "G'MIC 滤镜"
+
+#: ../../batcher/src/builtin_actions/_gmic_filter.py:50
+msgid "Applies a G'MIC filter non-interactively.\n\nSelect a filter in G'MIC and press Ctrl+C, or click the copy button. Then paste the text into the \"{}\" field."
+msgstr "以非交互方式应用 G'MIC 滤镜。\n\n在 G'MIC 中选择一个滤镜并按 Ctrl+C，或点击复制按钮。然后将文本粘贴到 \"{}\" 字段中。"
+
+#: ../../batcher/src/builtin_actions/_gmic_filter.py:53
+#: ../../batcher/src/builtin_actions/_gmic_filter.py:68
+msgid "Command"
+msgstr "命令"
+
+#: ../../batcher/src/builtin_actions/_gmic_filter.py:62
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:866
+#: ../../batcher/src/builtin_conditions.py:287
+msgid "Layers"
+msgstr "图层"
+
+#: ../../batcher/src/builtin_actions/_import.py:41
+msgid "File not found"
+msgstr "未找到文件"
+
+#: ../../batcher/src/builtin_actions/_import.py:119
+msgid "Import"
+msgstr "导入"
+
+#: ../../batcher/src/builtin_actions/_import.py:121
+msgid "Loads an image from a file."
+msgstr "从文件加载图像。"
+
+#: ../../batcher/src/builtin_actions/_import.py:132
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:820
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:873
+#: ../../batcher/src/update/_handlers/update_1_1.py:813
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:115
+msgid "Image"
+msgstr "图像"
+
+#: ../../batcher/src/builtin_actions/_import.py:142
+msgid "No recognized image formats in added files"
+msgstr "添加的文件中没有可识别的图像格式"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:169
+msgid "Image file \"{}\" does not exist."
+msgstr "图像文件 \"{}\" 不存在。"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:172
+msgid "Image file not specified."
+msgstr "未指定图像文件。"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:201
+msgid "No layers with color tag: {}."
+msgstr "没有带颜色标签的图层：{}。"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:303
+msgid "Unknown font unit: {}"
+msgstr "未知的字体单位：{}"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:659
+msgid "Insert Image as Background"
+msgstr "将图像插入为背景"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:661
+msgid "Insert Image as Foreground"
+msgstr "将图像插入为前景"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:663
+msgid "Insert Text as Background"
+msgstr "将文本插入为背景"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:665
+msgid "Insert Text as Foreground"
+msgstr "将文本插入为前景"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:667
+msgid "Insert Layers ({}) as Background"
+msgstr "将图层（{}）插入为背景"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:669
+msgid "Insert Layers ({}) as Foreground"
+msgstr "将图层（{}）插入为前景"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:672
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:794
+msgid "Insert Overlay (Watermark)"
+msgstr "插入覆盖层（水印）"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:762
+msgid "Without Color Tag: {}"
+msgstr "无颜色标签：{}"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:797
+msgid "Inserts an overlay behind or in front of the current layer.\n\nYou can apply subsequent actions on the inserted layer using \"{}\" or \"{}\"."
+msgstr "在当前图层后面或前面插入覆盖层。\n\n您可以使用 \"{}\" 或 \"{}\" 对插入的图层应用后续操作。"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:800
+#: ../../batcher/src/placeholders.py:154 ../../batcher/src/placeholders.py:155
+msgid "Layer Above (Foreground)"
+msgstr "上方图层（前景）"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:800
+#: ../../batcher/src/placeholders.py:152 ../../batcher/src/placeholders.py:153
+msgid "Layer Below (Background)"
+msgstr "下方图层（背景）"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:808
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:102
+msgid "Insert content"
+msgstr "插入内容"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:810
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:990
+#: ../../batcher/src/builtin_conditions.py:449
+#: ../../batcher/src/builtin_conditions.py:457
+#: ../../batcher/src/builtin_conditions.py:465
+#: ../../batcher/src/builtin_conditions.py:473
+#: ../../batcher/src/builtin_conditions.py:482
+#: ../../batcher/src/builtin_conditions.py:491
+#: ../../batcher/src/builtin_conditions.py:500
+#: ../../batcher/src/builtin_conditions.py:509
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:104
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:309
+msgid "File"
+msgstr "文件"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:811
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:837
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:991
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:105
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:134
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:310
+msgid "Text"
+msgstr "文本"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:827
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:123
+msgid "Image pattern"
+msgstr "图像模式"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:828
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:124
+msgid "This way, you can insert different overlays for each input."
+msgstr "这样，您可以为每个输入插入不同的覆盖层。"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:842
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:139
+msgid "Text pattern"
+msgstr "文本模式"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:853
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:151
+msgid "Color tag"
+msgstr "颜色标签"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:860
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:160
+msgid "Use pattern"
+msgstr "使用模式"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:861
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:161
+msgid "Using a pattern allows inserting different files or text for each input."
+msgstr "使用模式可以为每个输入插入不同的文件或文本。"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:867
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:171
+msgid "Font"
+msgstr "字体"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:884
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:200
+msgid "Font size"
+msgstr "字体大小"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:890
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:207
+msgid "Font color"
+msgstr "字体颜色"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:907
+#: ../../batcher/src/gui/widgets/item_box.py:392
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:226
+msgid "Size"
+msgstr "大小"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:909
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:228
+msgid "Aspect ratio is preserved. For absolute units, the inserted layer is scaled to fit within the specified size (maximum width or height)."
+msgstr "将保持宽高比。对于绝对单位，插入的图层将缩放以适配指定的大小（最大宽度或高度）。"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:933
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:249
+msgid "Rotation angle (degrees)"
+msgstr "旋转角度（度）"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:940
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:257
+msgid "Adjust placement"
+msgstr "调整位置"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:947
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:266
+msgid "Placement"
+msgstr "放置"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:956
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:279
+msgid "Offsets (X and Y)"
+msgstr "偏移（X 和 Y）"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:963
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:287
+msgid "Number of tiles"
+msgstr "平铺数量"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:964
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:288
+msgid "Set this to a value greater than 1 to enable tiling."
+msgstr "将此值设置为大于 1 以启用平铺。"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:975
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:300
+msgid "Foreground"
+msgstr "前景"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:976
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:301
+msgid "Background"
+msgstr "背景"
+
+#: ../../batcher/src/builtin_actions/_insert_overlay.py:992
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:311
+msgid "Layers with color tag"
+msgstr "带颜色标签的图层"
+
+#: ../../batcher/src/builtin_actions/_misc.py:62
+msgid "No layer below position {}."
+msgstr "位置 {} 下方没有图层。"
+
+#: ../../batcher/src/builtin_actions/_misc.py:139
+msgid "Duplicate Layer Below"
+msgstr "复制图层到下方"
+
+#: ../../batcher/src/builtin_actions/_misc.py:141
+msgid "Duplicate Layer Above"
+msgstr "复制图层到上方"
+
+#: ../../batcher/src/builtin_actions/_misc.py:144
+msgid "Duplicate Layer at Position {}"
+msgstr "复制位置 {} 处的图层"
+
+#: ../../batcher/src/builtin_actions/_misc.py:146
+#: ../../batcher/src/builtin_actions/_misc.py:189
+msgid "Duplicate Layer"
+msgstr "复制图层"
+
+#: ../../batcher/src/builtin_actions/_misc.py:159
+msgid "Merge with Layer Below"
+msgstr "与下方图层合并"
+
+#: ../../batcher/src/builtin_actions/_misc.py:161
+msgid "Merge with Layer Above"
+msgstr "与上方图层合并"
+
+#: ../../batcher/src/builtin_actions/_misc.py:164
+msgid "Merge Layer {} with Layer Below"
+msgstr "将图层 {} 与下方图层合并"
+
+#: ../../batcher/src/builtin_actions/_misc.py:166
+#: ../../batcher/src/builtin_actions/_misc.py:219
+msgid "Merge Layer"
+msgstr "合并图层"
+
+#: ../../batcher/src/builtin_actions/_misc.py:205
+msgid "Above layer"
+msgstr "上方图层"
+
+#: ../../batcher/src/builtin_actions/_misc.py:206
+msgid "Below layer"
+msgstr "下方图层"
+
+#: ../../batcher/src/builtin_actions/_misc.py:227
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:361
+msgid "Target Layer"
+msgstr "目标图层"
+
+#: ../../batcher/src/builtin_actions/_misc.py:235
+#: ../../batcher/src/builtin_actions/_misc.py:275
+#: ../../batcher/src/update/_handlers/update_0_4.py:23
+#: ../../batcher/src/update/_handlers/update_0_4.py:47
+#: ../../batcher/src/update/_handlers/update_1_2_6.py:372
+msgid "Merge type"
+msgstr "合并类型"
+
+#: ../../batcher/src/builtin_actions/_misc.py:245
+msgid "Merge Filters"
+msgstr "合并滤镜"
+
+#: ../../batcher/src/builtin_actions/_misc.py:247
+msgid "Merges all visible filters (layer effects) in the specified layer."
+msgstr "合并指定图层中的全部可见滤镜（图层效果）。"
+
+#: ../../batcher/src/builtin_actions/_misc.py:261
+msgid "Merge Visible Layers"
+msgstr "合并可见图层"
+
+#: ../../batcher/src/builtin_actions/_misc.py:264
+msgid "Merges all visible layers within the image into a single layer. Invisible layers are removed.\n\nThis is useful if the image contains multiple layers and you want to apply filters (layer effects) or other actions on the entire image."
+msgstr "将图像中的所有可见图层合并为单个图层。不可见图层将被移除。\n\n如果图像包含多个图层，且您想对整个图像应用滤镜（图层效果）或其他操作，这将非常有用。"
+
+#: ../../batcher/src/builtin_actions/_misc.py:284
+msgid "Flatten (Remove Alpha)"
+msgstr "拼合（移除 Alpha）"
+
+#: ../../batcher/src/builtin_actions/_misc.py:299
+msgid "Use custom background color"
+msgstr "使用自定义背景颜色"
+
+#: ../../batcher/src/builtin_actions/_misc.py:315
+msgid "Remove File Extension from Imported Images"
+msgstr "从导入的图像中移除文件扩展名"
+
+#: ../../batcher/src/builtin_actions/_misc.py:316
+msgid "Imported images represent non-native GIMP files (i.e. not XCF)."
+msgstr "导入的图像表示非 GIMP 原生文件（即非 XCF）。"
+
+#: ../../batcher/src/builtin_actions/_remove_folder_structure.py:45
+#: ../../batcher/src/builtin_actions/_remove_folder_structure.py:53
+msgid "Remove Folder Structure"
+msgstr "移除文件夹结构"
+
+#: ../../batcher/src/builtin_actions/_remove_folder_structure.py:61
+msgid "Consider visibility of parent folders"
+msgstr "考虑父文件夹的可见性"
+
+#: ../../batcher/src/builtin_actions/_rename.py:115
+#: ../../batcher/src/builtin_actions/_rename.py:120
+msgid "Rename to \"{}\""
+msgstr "重命名为 \"{}\""
+
+#: ../../batcher/src/builtin_actions/_rename.py:118
+msgid "Rename New Images to \"{}\""
+msgstr "将新图像重命名为 \"{}\""
+
+#: ../../batcher/src/builtin_actions/_rename.py:134
+#: ../../batcher/src/builtin_actions/_rename.py:165
+#: ../../batcher/src/builtin_actions/_rename.py:184
+#: ../../batcher/src/builtin_actions/_rename.py:209
+#: ../../batcher/src/builtin_actions/_rename.py:240
+#: ../../batcher/src/gui/commands/item.py:236
+#: ../../batcher/src/gui/main/command_lists.py:387
+msgid "Rename"
+msgstr "重命名"
+
+#: ../../batcher/src/builtin_actions/_rename.py:150
+msgid "Rename images"
+msgstr "重命名图像"
+
+#: ../../batcher/src/builtin_actions/_rename.py:156
+#: ../../batcher/src/builtin_actions/_rename.py:231
+msgid "Rename folders"
+msgstr "重命名文件夹"
+
+#: ../../batcher/src/builtin_actions/_rename.py:200
+msgid "Rename only new images"
+msgstr "仅重命名新图像"
+
+#: ../../batcher/src/builtin_actions/_rename.py:218
+#: ../../batcher/src/plugin_settings.py:514
+msgid "Layer filename pattern"
+msgstr "图层文件名模式"
+
+#: ../../batcher/src/builtin_actions/_rename.py:225
+#: ../../batcher/src/builtin_actions/_rename.py:256
+msgid "Rename layers"
+msgstr "重命名图层"
+
+#: ../../batcher/src/builtin_actions/_rename.py:249
+msgid "Layer name pattern"
+msgstr "图层名称模式"
+
+#: ../../batcher/src/builtin_actions/_rename.py:262
+msgid "Rename group layers"
+msgstr "重命名组图层"
+
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:587
+msgid "Resize Canvas"
+msgstr "调整画布大小"
+
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:589
+msgid "Resizes the image or layer extents."
+msgstr "调整图像或图层的范围。"
+
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:604
+msgid "Resize from Edges (Add Borders)"
+msgstr "从边缘调整大小（添加边框）"
+
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:605
+msgid "Resize from Position"
+msgstr "从位置调整大小"
+
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:606
+msgid "Resize to Aspect Ratio"
+msgstr "调整为宽高比"
+
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:607
+msgid "Resize to Area"
+msgstr "调整到区域"
+
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:608
+msgid "Resize to Layer Size"
+msgstr "调整为图层大小"
+
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:609
+msgid "Resize to Image Size"
+msgstr "调整为图像大小"
+
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:611
+#: ../../batcher/src/update/_handlers/update_1_1.py:384
+msgid "How to resize"
+msgstr "如何调整大小"
+
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:617
+#: ../../batcher/src/update/_handlers/update_1_1.py:391
+msgid "Fill added space with color"
+msgstr "用颜色填充新增空间"
+
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:623
+#: ../../batcher/src/update/_handlers/update_1_1.py:398
+msgid "Color for added space"
+msgstr "新增空间的颜色"
+
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:629
+#: ../../batcher/src/update/_handlers/update_1_1.py:405
+msgid "Resize by the same amount from each side"
+msgstr "从每一侧按相同数量调整大小"
+
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:807
+#: ../../batcher/src/update/_handlers/update_1_1.py:714
+msgid "Offset X"
+msgstr "偏移 X"
+
+#: ../../batcher/src/builtin_actions/_resize_canvas.py:823
+#: ../../batcher/src/update/_handlers/update_1_1.py:743
+msgid "Offset Y"
+msgstr "偏移 Y"
+
+#: ../../batcher/src/builtin_actions/_rotate.py:272
+msgid "Rotate, 90°"
+msgstr "旋转 90°"
+
+#: ../../batcher/src/builtin_actions/_rotate.py:274
+msgid "Rotate, 180°"
+msgstr "旋转 180°"
+
+#: ../../batcher/src/builtin_actions/_rotate.py:276
+msgid "Rotate, 270°"
+msgstr "旋转 270°"
+
+#: ../../batcher/src/builtin_actions/_rotate.py:287
+msgid "Rotate, {}{}"
+msgstr "旋转 {}{}"
+
+#: ../../batcher/src/builtin_actions/_rotate.py:289
+#: ../../batcher/src/builtin_actions/_rotate.py:291
+#: ../../batcher/src/builtin_actions/_rotate.py:309
+msgid "Rotate"
+msgstr "旋转"
+
+#: ../../batcher/src/builtin_actions/_rotate.py:325
+msgid "90° (clockwise)"
+msgstr "90°（顺时针）"
+
+#: ../../batcher/src/builtin_actions/_rotate.py:326
+msgid "180°"
+msgstr "180°"
+
+#: ../../batcher/src/builtin_actions/_rotate.py:327
+msgid "270° (counter-clockwise)"
+msgstr "270°（逆时针）"
+
+#: ../../batcher/src/builtin_actions/_rotate.py:330
+msgid "Angle"
+msgstr "角度"
+
+#: ../../batcher/src/builtin_actions/_rotate.py:339
+msgid "Custom angle"
+msgstr "自定义角度"
+
+#: ../../batcher/src/builtin_actions/_rotate.py:345
+#: ../../batcher/src/update/_handlers/update_1_2_8.py:101
+msgid "Resize image to fit"
+msgstr "调整图像以适配"
+
+#: ../../batcher/src/builtin_actions/_rotate.py:352
+msgid "How to handle boundaries"
+msgstr "如何处理边界"
+
+#: ../../batcher/src/builtin_actions/_rotate.py:359
+#: ../../batcher/src/builtin_actions/_scale.py:623
+msgid "Interpolation"
+msgstr "插值"
+
+#: ../../batcher/src/builtin_actions/_rotate.py:365
+msgid "Rotate around the center"
+msgstr "围绕中心旋转"
+
+#: ../../batcher/src/builtin_actions/_rotate.py:381
+msgid "Horizontal position of center"
+msgstr "中心的水平位置"
+
+#: ../../batcher/src/builtin_actions/_rotate.py:397
+msgid "Vertical position of center"
+msgstr "中心的垂直位置"
+
+#: ../../batcher/src/builtin_actions/_save.py:155
+msgid "Save (New and Imported Images to \"{}\")"
+msgstr "保存（新图像和导入的图像到 \"{}\"）"
+
+#: ../../batcher/src/builtin_actions/_save.py:157
+#: ../../batcher/src/builtin_actions/_save.py:179
+msgid "Save"
+msgstr "保存"
+
+#: ../../batcher/src/builtin_actions/_save.py:161
+msgid "Save to \"{}\""
+msgstr "保存到 \"{}\""
+
+#: ../../batcher/src/builtin_actions/_save.py:182
+msgid "Saves the image in the native GIMP format (XCF). To export the image in another file format, use the \"Export Images\" menu."
+msgstr "将图像保存为 GIMP 原生格式（XCF）。要以其他文件格式导出图像，请使用 \"导出图像\" 菜单。"
+
+#: ../../batcher/src/builtin_actions/_save.py:200
+msgid "Output folder for new and imported images"
+msgstr "新图像和导入图像的输出文件夹"
+
+#: ../../batcher/src/builtin_actions/_scale.py:509
+msgid "Scale, {}{}×{}{}"
+msgstr "缩放 {}{}×{}{}"
+
+#: ../../batcher/src/builtin_actions/_scale.py:512
+msgid "Scale, Width {}{}"
+msgstr "缩放：宽度 {}{}"
+
+#: ../../batcher/src/builtin_actions/_scale.py:515
+msgid "Scale, Height {}{}"
+msgstr "缩放：高度 {}{}"
+
+#: ../../batcher/src/builtin_actions/_scale.py:518
+msgid "Scale, Fit Within {}{}×{}{}"
+msgstr "缩放：适配于 {}{}×{}{}"
+
+#: ../../batcher/src/builtin_actions/_scale.py:521
+msgid "Scale, Canvas {}{}×{}{}"
+msgstr "缩放：画布 {}{}×{}{}"
+
+#: ../../batcher/src/builtin_actions/_scale.py:524
+#: ../../batcher/src/builtin_actions/_scale.py:558
+msgid "Scale"
+msgstr "缩放"
+
+#: ../../batcher/src/builtin_actions/_scale.py:574
+msgid "Stretch"
+msgstr "拉伸"
+
+#: ../../batcher/src/builtin_actions/_scale.py:575
+msgid "Match width (keep aspect ratio)"
+msgstr "匹配宽度（保持宽高比）"
+
+#: ../../batcher/src/builtin_actions/_scale.py:576
+msgid "Match height (keep aspect ratio)"
+msgstr "匹配高度（保持宽高比）"
+
+#: ../../batcher/src/builtin_actions/_scale.py:577
+msgid "Fit within bounds"
+msgstr "适配在范围内"
+
+#: ../../batcher/src/builtin_actions/_scale.py:578
+msgid "Fit to canvas"
+msgstr "适配画布"
+
+#: ../../batcher/src/builtin_actions/_scale.py:580
+msgid "How to scale"
+msgstr "如何缩放"
+
+#: ../../batcher/src/builtin_actions/_scale.py:629
+msgid "Use local origin"
+msgstr "使用局部原点"
+
+#: ../../batcher/src/builtin_actions/_scale.py:635
+#: ../../batcher/src/update/_handlers/update_1_1.py:214
+msgid "Set image resolution in DPI"
+msgstr "设置图像分辨率（DPI）"
+
+#. FOR TRANSLATORS: "X" represents the X-axis.
+#: ../../batcher/src/builtin_actions/_scale.py:651
+#: ../../batcher/src/update/_handlers/update_1_1.py:231
+msgid "X"
+msgstr "X"
+
+#. FOR TRANSLATORS: "Y" represents the Y-axis.
+#: ../../batcher/src/builtin_actions/_scale.py:653
+#: ../../batcher/src/update/_handlers/update_1_1.py:232
+msgid "Y"
+msgstr "Y"
+
+#: ../../batcher/src/builtin_actions/_scale.py:660
+#: ../../batcher/src/update/_handlers/update_1_1.py:245
+msgid "Padding color"
+msgstr "内边距颜色"
+
+#: ../../batcher/src/builtin_actions/_scale.py:696
+#: ../../batcher/src/update/_handlers/update_1_2_10.py:123
+msgid "Always"
+msgstr "始终"
+
+#: ../../batcher/src/builtin_actions/_scale.py:697
+#: ../../batcher/src/update/_handlers/update_1_2_10.py:124
+msgid "Smaller than new dimensions"
+msgstr "小于新尺寸"
+
+#: ../../batcher/src/builtin_actions/_scale.py:698
+#: ../../batcher/src/update/_handlers/update_1_2_10.py:125
+msgid "Larger than new dimensions"
+msgstr "大于新尺寸"
+
+#: ../../batcher/src/builtin_actions/_scale.py:699
+msgid "Smaller than..."
+msgstr "小于..."
+
+#: ../../batcher/src/builtin_actions/_scale.py:700
+msgid "Larger than..."
+msgstr "大于..."
+
+#: ../../batcher/src/builtin_actions/_scale.py:702
+#: ../../batcher/src/update/_handlers/update_1_2_10.py:129
+msgid "When to scale"
+msgstr "何时缩放"
+
+#: ../../batcher/src/builtin_actions/_scale.py:717
+#: ../../batcher/src/update/_handlers/update_1_2_10.py:159
+msgid "Custom width"
+msgstr "自定义宽度"
+
+#: ../../batcher/src/builtin_actions/_scale.py:732
+#: ../../batcher/src/update/_handlers/update_1_2_10.py:189
+msgid "Custom height"
+msgstr "自定义高度"
+
+#: ../../batcher/src/builtin_actions/_utils.py:79
+#: ../../batcher/src/update/_handlers/update_1_1.py:558
+msgid "Top left"
+msgstr "左上"
+
+#: ../../batcher/src/builtin_actions/_utils.py:81
+#: ../../batcher/src/update/_handlers/update_1_1.py:560
+msgid "Top right"
+msgstr "右上"
+
+#: ../../batcher/src/builtin_actions/_utils.py:85
+#: ../../batcher/src/update/_handlers/update_1_1.py:564
+msgid "Bottom left"
+msgstr "左下"
+
+#: ../../batcher/src/builtin_actions/_utils.py:87
+#: ../../batcher/src/update/_handlers/update_1_1.py:566
+msgid "Bottom right"
+msgstr "右下"
+
+#: ../../batcher/src/builtin_actions/_utils.py:125
+msgid "degrees"
+msgstr "度"
+
+#: ../../batcher/src/builtin_actions/_utils.py:126
+msgid "radians"
+msgstr "弧度"
+
+#: ../../batcher/src/builtin_actions/_utils.py:351
+msgid "The image has no layers."
+msgstr "该图像没有图层。"
+
+#: ../../batcher/src/builtin_conditions.py:215
+msgid "Starting with \"{}\""
+msgstr "以 \"{}\" 开头"
+
+#: ../../batcher/src/builtin_conditions.py:217
+msgid "Starting with Any Text"
+msgstr "以任意文本开头"
+
+#: ../../batcher/src/builtin_conditions.py:220
+msgid "Not Starting with \"{}\""
+msgstr "不以 \"{}\" 开头"
+
+#: ../../batcher/src/builtin_conditions.py:222
+msgid "Not Starting with Any Text"
+msgstr "不以任意文本开头"
+
+#: ../../batcher/src/builtin_conditions.py:225
+msgid "Containing \"{}\""
+msgstr "包含 \"{}\""
+
+#: ../../batcher/src/builtin_conditions.py:227
+msgid "Containing Any Text"
+msgstr "包含任意文本"
+
+#: ../../batcher/src/builtin_conditions.py:230
+msgid "Not Containing \"{}\""
+msgstr "不包含 \"{}\""
+
+#: ../../batcher/src/builtin_conditions.py:232
+msgid "Not Containing Any Text"
+msgstr "不包含任意文本"
+
+#: ../../batcher/src/builtin_conditions.py:235
+msgid "Ending with \"{}\""
+msgstr "以 \"{}\" 结尾"
+
+#: ../../batcher/src/builtin_conditions.py:237
+msgid "Ending with Any Text"
+msgstr "以任意文本结尾"
+
+#: ../../batcher/src/builtin_conditions.py:240
+msgid "Not Ending with \"{}\""
+msgstr "不以 \"{}\" 结尾"
+
+#: ../../batcher/src/builtin_conditions.py:242
+msgid "Not Ending with Any Text"
+msgstr "不以任意文本结尾"
+
+#: ../../batcher/src/builtin_conditions.py:244
+msgid "Matching Pattern \"{}\""
+msgstr "匹配模式 \"{}\""
+
+#. FOR TRANSLATORS: Think of "case-insensitive matching" when translating this
+#: ../../batcher/src/builtin_conditions.py:249
+msgid " (Case-Insensitive)"
+msgstr "（不区分大小写）"
+
+#: ../../batcher/src/builtin_conditions.py:295
+msgid "Group Layers"
+msgstr "组图层"
+
+#. FOR TRANSLATORS: Think of "Only visible items" when translating this
+#: ../../batcher/src/builtin_conditions.py:304 ../../batcher/src/pypdb.py:476
+msgid "Visible"
+msgstr "可见"
+
+#. FOR TRANSLATORS: Think of "Only items selected in GIMP" when translating this
+#: ../../batcher/src/builtin_conditions.py:313
+msgid "Selected in GIMP"
+msgstr "在 GIMP 中已选中"
+
+#. FOR TRANSLATORS: Think of "Only items with color tags" when translating this
+#: ../../batcher/src/builtin_conditions.py:322
+msgid "With Color Tags"
+msgstr "带颜色标签"
+
+#: ../../batcher/src/builtin_conditions.py:329
+#: ../../batcher/src/builtin_conditions.py:350
+msgid "Color tags"
+msgstr "颜色标签"
+
+#. FOR TRANSLATORS: Think of "Only items without color tags" when translating this
+#: ../../batcher/src/builtin_conditions.py:343
+msgid "Without Color Tags"
+msgstr "不带颜色标签"
+
+#. FOR TRANSLATORS: Think of "Only items without a color tag" when translating this
+#: ../../batcher/src/builtin_conditions.py:364
+msgid "Without Color Tag"
+msgstr "无颜色标签"
+
+#. FOR TRANSLATORS: Think of "Only items matching text" when translating this
+#: ../../batcher/src/builtin_conditions.py:391
+msgid "Matching Text..."
+msgstr "匹配文本..."
+
+#: ../../batcher/src/builtin_conditions.py:392
+#: ../../batcher/src/builtin_conditions.py:432
+#: ../../batcher/src/builtin_conditions.py:441
+msgid "Naming"
+msgstr "命名"
+
+#: ../../batcher/src/builtin_conditions.py:401
+#: ../../batcher/src/update/_handlers/update_1_1.py:839
+msgid "Starts with text"
+msgstr "以文本开头"
+
+#: ../../batcher/src/builtin_conditions.py:402
+#: ../../batcher/src/update/_handlers/update_1_1.py:840
+msgid "Does not start with text"
+msgstr "不以文本开头"
+
+#: ../../batcher/src/builtin_conditions.py:403
+#: ../../batcher/src/update/_handlers/update_1_1.py:841
+msgid "Contains text"
+msgstr "包含文本"
+
+#: ../../batcher/src/builtin_conditions.py:404
+#: ../../batcher/src/update/_handlers/update_1_1.py:842
+msgid "Does not contain text"
+msgstr "不包含文本"
+
+#: ../../batcher/src/builtin_conditions.py:405
+#: ../../batcher/src/update/_handlers/update_1_1.py:843
+msgid "Ends with text"
+msgstr "以文本结尾"
+
+#: ../../batcher/src/builtin_conditions.py:406
+#: ../../batcher/src/update/_handlers/update_1_1.py:844
+msgid "Does not end with text"
+msgstr "不以文本结尾"
+
+#: ../../batcher/src/builtin_conditions.py:407
+#: ../../batcher/src/update/_handlers/update_1_1.py:845
+msgid "Matches regular expression"
+msgstr "匹配正则表达式"
+
+#: ../../batcher/src/builtin_conditions.py:409
+msgid "How to perform matching"
+msgstr "如何执行匹配"
+
+#: ../../batcher/src/builtin_conditions.py:415
+msgid "Text to match"
+msgstr "要匹配的文本"
+
+#: ../../batcher/src/builtin_conditions.py:421
+msgid "Ignore case sensitivity"
+msgstr "忽略大小写"
+
+#. FOR TRANSLATORS: Think of "Only items matching file extension" when translating this
+#: ../../batcher/src/builtin_conditions.py:431
+msgid "Matching File Extension"
+msgstr "匹配文件扩展名"
+
+#. FOR TRANSLATORS: Think of "Only items with a recognized file format" when translating this
+#: ../../batcher/src/builtin_conditions.py:440
+msgid "Recognized File Format"
+msgstr "可识别的文件格式"
+
+#: ../../batcher/src/builtin_conditions.py:448
+msgid "Imported"
+msgstr "已导入"
+
+#: ../../batcher/src/builtin_conditions.py:456
+msgid "Not Imported"
+msgstr "未导入"
+
+#: ../../batcher/src/builtin_conditions.py:464
+msgid "Saved or Exported"
+msgstr "已保存或已导出"
+
+#: ../../batcher/src/builtin_conditions.py:472
+msgid "Not Saved or Exported"
+msgstr "未保存或未导出"
+
+#. FOR TRANSLATORS: Think of "Only items with unsaved changes" when translating this
+#: ../../batcher/src/builtin_conditions.py:481
+msgid "With Unsaved Changes"
+msgstr "有未保存的更改"
+
+#. FOR TRANSLATORS: Think of "Only items with no unsaved changes" when translating this
+#: ../../batcher/src/builtin_conditions.py:490
+msgid "With No Unsaved Changes"
+msgstr "无未保存的更改"
+
+#. FOR TRANSLATORS: Think of "Only items being an XCF (native GIMP) file" when translating this
+#: ../../batcher/src/builtin_conditions.py:499
+msgid "XCF (Native GIMP) File"
+msgstr "XCF（GIMP 原生）文件"
+
+#. FOR TRANSLATORS: Think of "Only items not being an XCF file" when translating this
+#: ../../batcher/src/builtin_conditions.py:508
+msgid "Not XCF (Native GIMP) File"
+msgstr "非 XCF（GIMP 原生）文件"
+
+#. FOR TRANSLATORS: Think of "Only top-level items" when translating this
+#: ../../batcher/src/builtin_conditions.py:517
+msgid "Top-Level"
+msgstr "顶层"
+
+#: ../../batcher/src/commands.py:521
+msgid "Built-in"
+msgstr "内置"
+
+#: ../../batcher/src/commands.py:522
+msgid "GIMP PDB procedure"
+msgstr "GIMP PDB 过程"
+
+#: ../../batcher/src/commands.py:523
+msgid "GEGL operation"
+msgstr "GEGL 操作"
+
+#: ../../batcher/src/commands.py:570
+msgid "_More options"
+msgstr "更多选项(_M)"
+
+#: ../../batcher/src/commands.py:580
+msgid "Enable for previews"
+msgstr "为预览启用"
+
+#: ../../batcher/src/commands.py:643
+msgid "Also apply to parent folders"
+msgstr "同时应用于父文件夹"
+
+#: ../../batcher/src/commands.py:763
+msgid "This filter cannot be applied non-destructively."
+msgstr "此滤镜无法以非破坏性方式应用。"
+
+#: ../../batcher/src/core.py:587
+msgid "Processing started"
+msgstr "处理已开始"
+
+#: ../../batcher/src/core.py:1009
+msgid "An error occurred. Please check the error console for details, if any. You can access the error console in GIMP via Windows → Dockable Dialogs → Error Console."
+msgstr "发生错误。请查看错误控制台以了解详情（如果有）。您可以在 GIMP 中通过 窗口 → 可停靠对话框 → 错误控制台 访问错误控制台。"
+
+#: ../../batcher/src/core.py:1069 ../../batcher/src/core.py:1070
+msgid "Stopped"
+msgstr "已停止"
+
+#: ../../batcher/src/core.py:1072
+msgid "Processing \"{}\""
+msgstr "正在处理 \"{}\""
+
+#: ../../batcher/src/core.py:1083 ../../batcher/src/core.py:1096
+msgid "Error: {}: {}"
+msgstr "错误：{}：{}"
+
+#: ../../batcher/src/core.py:1306
+msgid "Done. {} images processed."
+msgstr "完成。已处理 {} 张图像。"
+
+#: ../../batcher/src/core.py:1308
+msgid "Done. {} out of {} images successfully processed."
+msgstr "完成。共 {} 张图像中成功处理了 {} 张。"
+
+#: ../../batcher/src/core.py:1418
+msgid "Done. {} layers processed."
+msgstr "完成。已处理 {} 个图层。"
+
+#: ../../batcher/src/core.py:1420
+msgid "Done. {} out of {} layers successfully processed."
+msgstr "完成。共 {} 个图层中成功处理了 {} 个。"
+
+#: ../../batcher/src/directory.py:146
+msgid "Match input folders"
+msgstr "匹配输入文件夹"
+
+#: ../../batcher/src/directory.py:152
+msgid "Use original location (override)"
+msgstr "使用原始位置（覆盖）"
+
+#: ../../batcher/src/exceptions.py:63
+msgid "Item:"
+msgstr "项目："
+
+#: ../../batcher/src/exceptions.py:65
+msgid "File extension:"
+msgstr "文件扩展名："
+
+#. FOR TRANSLATORS: Think of e.g. "PNG image" when translating this.
+#: ../../batcher/src/file_formats.py:158
+msgid "{} image"
+msgstr "{} 图像"
+
+#: ../../batcher/src/gui/commands/browser.py:131
+msgid "Filters, Layer Effects"
+msgstr "滤镜、图层效果"
+
+#: ../../batcher/src/gui/commands/browser.py:132
+msgid "Plug-ins"
+msgstr "插件"
+
+#: ../../batcher/src/gui/commands/browser.py:133
+msgid "GIMP Procedures"
+msgstr "GIMP 过程"
+
+#: ../../batcher/src/gui/commands/browser.py:134
+msgid "Other"
+msgstr "其他"
+
+#: ../../batcher/src/gui/commands/browser.py:474
+#: ../../batcher/src/gui/widgets/parasite_editor.py:65
+msgid "Name"
+msgstr "名称"
+
+#: ../../batcher/src/gui/commands/browser.py:514
+msgid "Search"
+msgstr "搜索"
+
+#: ../../batcher/src/gui/commands/browser.py:526
+msgid "by name"
+msgstr "按名称"
+
+#: ../../batcher/src/gui/commands/browser.py:530
+msgid "by internal name"
+msgstr "按内部名称"
+
+#: ../../batcher/src/gui/commands/browser.py:534
+msgid "by description"
+msgstr "按描述"
+
+#: ../../batcher/src/gui/commands/browser.py:580
+msgid "Select an action"
+msgstr "选择一个操作"
+
+#: ../../batcher/src/gui/commands/browser.py:605
+msgid "_Add"
+msgstr "添加(_A)"
+
+#: ../../batcher/src/gui/commands/browser.py:606
+#: ../../batcher/src/gui/commands/editor.py:56
+#: ../../batcher/src/gui/log_viewer.py:66
+#: ../../batcher/src/gui/main/main.py:155
+#: ../../batcher/src/gui/main/main.py:391
+#: ../../batcher/src/gui/main/_utils.py:57
+#: ../../batcher/src/gui/messages.py:101
+msgid "_Close"
+msgstr "关闭(_C)"
+
+#: ../../batcher/src/gui/commands/editor.py:53
+#: ../../batcher/src/gui/commands/editor.py:167
+#: ../../batcher/src/gui/main/_utils.py:53
+msgid "_Reset"
+msgstr "重置(_R)"
+
+#: ../../batcher/src/gui/commands/editor.py:164
+msgid "_Preview"
+msgstr "预览(_P)"
+
+#: ../../batcher/src/gui/commands/editor.py:280
+msgid "Show more information"
+msgstr "显示更多信息"
+
+#: ../../batcher/src/gui/commands/editor.py:669
+msgid "Load Preset from File..."
+msgstr "从文件加载预设..."
+
+#: ../../batcher/src/gui/commands/editor.py:672
+msgid "Save Preset to File..."
+msgstr "将预设保存到文件..."
+
+#: ../../batcher/src/gui/commands/editor.py:684
+msgid "Manage presets"
+msgstr "管理预设"
+
+#: ../../batcher/src/gui/commands/editor.py:687
+msgid "Use the built-in {} to load or save a preset. If not available, upgrade to the latest version of GIMP."
+msgstr "使用内置的 {} 来加载或保存预设。如果不可用，请升级到最新版本的 GIMP。"
+
+#: ../../batcher/src/gui/commands/editor.py:707
+#: ../../batcher/src/gui/commands/editor.py:783
+msgid "Load Preset from File"
+msgstr "从文件加载预设"
+
+#: ../../batcher/src/gui/commands/editor.py:722
+msgid "Preset file not found."
+msgstr "未找到预设文件。"
+
+#: ../../batcher/src/gui/commands/editor.py:729
+msgid "The specified preset file is not valid."
+msgstr "指定的预设文件无效。"
+
+#: ../../batcher/src/gui/commands/editor.py:774
+msgid "Some values could not be loaded from the preset file:"
+msgstr "无法从预设文件加载某些值："
+
+#: ../../batcher/src/gui/commands/editor.py:842
+#, python-brace-format
+msgid "Could not save preset file \"{config_filepath}\":"
+msgstr "无法保存预设文件 \"{config_filepath}\"："
+
+#: ../../batcher/src/gui/commands/editor.py:849
+msgid "Preset successfully saved."
+msgstr "预设已成功保存。"
+
+#: ../../batcher/src/gui/commands/editor.py:852
+msgid "Some values could not be saved to the preset file:"
+msgstr "无法将某些值保存到预设文件："
+
+#: ../../batcher/src/gui/commands/item.py:230
+msgid "Edit"
+msgstr "编辑"
+
+#: ../../batcher/src/gui/commands/item.py:237
+msgid "Move up"
+msgstr "上移"
+
+#: ../../batcher/src/gui/commands/item.py:238
+msgid "Move down"
+msgstr "下移"
+
+#: ../../batcher/src/gui/commands/item.py:241
+msgid "Duplicate"
+msgstr "复制"
+
+#: ../../batcher/src/gui/commands/item.py:245
+#: ../../batcher/src/gui/main/previews.py:311
+#: ../../batcher/src/gui/widgets/item_box.py:519
+msgid "Remove"
+msgstr "移除"
+
+#: ../../batcher/src/gui/commands/item.py:252
+#: ../../batcher/src/gui/main/previews.py:207
+#: ../../batcher/src/gui/preview/image.py:236
+msgid "Options"
+msgstr "选项"
+
+#: ../../batcher/src/gui/commands/item.py:266
+msgid "Show error details"
+msgstr "显示错误详情"
+
+#: ../../batcher/src/gui/log_viewer.py:55
+msgid "Logs"
+msgstr "日志"
+
+#: ../../batcher/src/gui/log_viewer.py:65
+msgid "_Save to File"
+msgstr "保存到文件(_S)"
+
+#: ../../batcher/src/gui/log_viewer.py:112
+msgid "Save Logs to File"
+msgstr "将日志保存到文件"
+
+#: ../../batcher/src/gui/log_viewer.py:122
+msgid "Log file"
+msgstr "日志文件"
+
+#: ../../batcher/src/gui/log_viewer.py:141
+msgid "Logs saved to \"{}\"."
+msgstr "日志已保存到 \"{}\"。"
+
+#: ../../batcher/src/gui/main/batcher_manager.py:32
+msgid "Do you want to continue processing and ignore any subsequent errors? You can permanently ignore errors by checking \"{}\" in the settings."
+msgstr "您想继续处理并忽略之后的任何错误吗？您可以通过在设置中勾选 \"{}\" 来永久忽略错误。"
+
+#: ../../batcher/src/gui/main/batcher_manager.py:34
+#: ../../batcher/src/update/_handlers/update_1_2_10.py:68
+msgid "Continue on Error"
+msgstr "出错时继续"
+
+#: ../../batcher/src/gui/main/batcher_manager.py:44
+msgid "Continue"
+msgstr "继续"
+
+#: ../../batcher/src/gui/main/batcher_manager.py:44
+msgid "Stop"
+msgstr "停止"
+
+#: ../../batcher/src/gui/main/command_lists.py:39
+msgid "Add _Action..."
+msgstr "添加操作(_A)..."
+
+#: ../../batcher/src/gui/main/command_lists.py:41
+msgid "Add Custom Action..."
+msgstr "添加自定义操作..."
+
+#: ../../batcher/src/gui/main/command_lists.py:42
+msgid "Add Custom Action"
+msgstr "添加自定义操作"
+
+#: ../../batcher/src/gui/main/command_lists.py:55
+msgid "Add C_ondition..."
+msgstr "添加条件(_O)..."
+
+#: ../../batcher/src/gui/main/command_lists.py:108
+msgid "Skipped: {}"
+msgstr "已跳过：{}"
+
+#: ../../batcher/src/gui/main/command_lists.py:128
+msgid "Actions"
+msgstr "操作"
+
+#: ../../batcher/src/gui/main/command_lists.py:142
+msgid "Conditions"
+msgstr "条件"
+
+#: ../../batcher/src/gui/main/command_lists.py:386
+msgid "Exporting to input folders can overwrite original images.\nAdd and adjust a {} action before export to avoid losing data."
+msgstr "导出到输入文件夹可能会覆盖原始图像。\n请在导出前添加并调整一个 {} 操作以避免数据丢失。"
+
+#: ../../batcher/src/gui/main/export_settings.py:66
+msgid "Output Folder:"
+msgstr "输出文件夹："
+
+#: ../../batcher/src/gui/main/export_settings.py:77
+msgid "Filename and Format:"
+msgstr "文件名与格式："
+
+#: ../../batcher/src/gui/main/export_settings.py:95
+msgid "Export options"
+msgstr "导出选项"
+
+#: ../../batcher/src/gui/main/export_settings.py:215
+msgid "Export Options"
+msgstr "导出选项"
+
+#: ../../batcher/src/gui/main/export_settings.py:331
+msgid "Exporting to input folders can overwrite original images.\nAdjust the {} field to avoid losing data."
+msgstr "导出到输入文件夹可能会覆盖原始图像。\n请调整 {} 字段以避免数据丢失。"
+
+#: ../../batcher/src/gui/main/export_settings.py:332
+msgid "Filename"
+msgstr "文件名"
+
+#: ../../batcher/src/gui/main/main.py:106
+msgid "Input Images"
+msgstr "输入图像"
+
+#: ../../batcher/src/gui/main/main.py:108
+msgid "Input Layers"
+msgstr "输入图层"
+
+#: ../../batcher/src/gui/main/main.py:110
+msgid "Input Items"
+msgstr "输入项目"
+
+#: ../../batcher/src/gui/main/main.py:146
+#: ../../batcher/src/gui/main/main.py:510
+msgid "_Export"
+msgstr "导出(_E)"
+
+#: ../../batcher/src/gui/main/main.py:148
+#: ../../batcher/src/gui/main/main.py:512
+msgid "_Run"
+msgstr "运行(_R)"
+
+#: ../../batcher/src/gui/main/main.py:157
+msgid "_Stop"
+msgstr "停止(_S)"
+
+#: ../../batcher/src/gui/main/main.py:389
+#: ../../batcher/src/gui/main/main.py:518
+msgid "_Cancel"
+msgstr "取消(_C)"
+
+#: ../../batcher/src/gui/main/main.py:402
+msgid "_Help"
+msgstr "帮助(_H)"
+
+#: ../../batcher/src/gui/main/main.py:504
+msgid "Show this dialog"
+msgstr "显示此对话框"
+
+#: ../../batcher/src/gui/main/previews.py:263
+msgid "Drop or paste files and folders here, or use the button above to add them"
+msgstr "将文件和文件夹拖放或粘贴到此处，或使用上方的按钮添加"
+
+#: ../../batcher/src/gui/main/previews.py:286
+msgid "Add Files..."
+msgstr "添加文件..."
+
+#: ../../batcher/src/gui/main/previews.py:287
+msgid "Add Folders..."
+msgstr "添加文件夹..."
+
+#: ../../batcher/src/gui/main/previews.py:296
+msgid "Add"
+msgstr "添加"
+
+#: ../../batcher/src/gui/main/previews.py:301
+msgid "Remove Selected"
+msgstr "移除所选"
+
+#: ../../batcher/src/gui/main/previews.py:302
+msgid "Remove All"
+msgstr "移除全部"
+
+#: ../../batcher/src/gui/main/previews.py:329
+msgid "Import Options..."
+msgstr "导入选项..."
+
+#: ../../batcher/src/gui/main/previews.py:344
+msgid "Add Files"
+msgstr "添加文件"
+
+#: ../../batcher/src/gui/main/previews.py:346
+msgid "Add Folders"
+msgstr "添加文件夹"
+
+#: ../../batcher/src/gui/main/previews.py:394
+msgid "Sort"
+msgstr "排序"
+
+#: ../../batcher/src/gui/main/previews.py:400
+msgid "Original name"
+msgstr "原始名称"
+
+#: ../../batcher/src/gui/main/previews.py:405
+msgid "New name"
+msgstr "新名称"
+
+#: ../../batcher/src/gui/main/previews.py:410
+msgid "Modification date"
+msgstr "修改日期"
+
+#: ../../batcher/src/gui/main/previews.py:416
+msgid "Creation date"
+msgstr "创建日期"
+
+#: ../../batcher/src/gui/main/previews.py:421
+msgid "File size"
+msgstr "文件大小"
+
+#: ../../batcher/src/gui/main/previews.py:426
+msgid "Folders first"
+msgstr "文件夹优先"
+
+#: ../../batcher/src/gui/main/previews.py:430
+msgid "Ascending order"
+msgstr "升序"
+
+#: ../../batcher/src/gui/main/previews.py:434
+msgid "Case-sensitive"
+msgstr "区分大小写"
+
+#: ../../batcher/src/gui/main/previews.py:629
+msgid "Import Options"
+msgstr "导入选项"
+
+#: ../../batcher/src/gui/main/previews.py:712
+msgid "Copied the selected images and folders as text."
+msgstr "已将选中的图像和文件夹复制为文本。"
+
+#: ../../batcher/src/gui/main/previews.py:772
+msgid "You are about to add a top-level folder named \"{}\". Are you sure you want to continue?"
+msgstr "您即将添加一个名为 \"{}\" 的顶层文件夹。确定要继续吗？"
+
+#: ../../batcher/src/gui/main/previews.py:784
+msgid "You are about to add more than {} files. Are you sure you want to continue?"
+msgstr "您即将添加超过 {} 个文件。确定要继续吗？"
+
+#: ../../batcher/src/gui/main/previews.py:794
+msgid "<b>WARNING:</b> You are about to add more than {} files. To be on the safe side, check if you added the files or folders you really wanted. Do you want to continue?"
+msgstr "<b>警告：</b>您即将添加超过 {} 个文件。为保险起见，请检查您是否添加了真正想要的文件或文件夹。要继续吗？"
+
+#: ../../batcher/src/gui/main/previews.py:849
+msgid "Yes"
+msgstr "是"
+
+#: ../../batcher/src/gui/main/previews.py:849
+msgid "No"
+msgstr "否"
+
+#: ../../batcher/src/gui/main/previews.py:997
+msgid "The preview no longer updates automatically as rendering takes too long."
+msgstr "由于渲染时间过长，预览不再自动更新。"
+
+#: ../../batcher/src/gui/main/settings_manager.py:50
+msgid "_Settings"
+msgstr "设置(_S)"
+
+#: ../../batcher/src/gui/main/settings_manager.py:72
+msgid "Save Settings"
+msgstr "保存设置"
+
+#: ../../batcher/src/gui/main/settings_manager.py:73
+msgid "Load Settings from File..."
+msgstr "从文件加载设置..."
+
+#: ../../batcher/src/gui/main/settings_manager.py:74
+msgid "Save Settings to File..."
+msgstr "将设置保存到文件..."
+
+#: ../../batcher/src/gui/main/settings_manager.py:75
+msgid "Reset Settings"
+msgstr "重置设置"
+
+#: ../../batcher/src/gui/main/settings_manager.py:77
+msgid "View Logs"
+msgstr "查看日志"
+
+#: ../../batcher/src/gui/main/settings_manager.py:78
+msgid "Preferences..."
+msgstr "偏好设置..."
+
+#: ../../batcher/src/gui/main/settings_manager.py:117
+msgid "Failed to save settings."
+msgstr "保存设置失败。"
+
+#: ../../batcher/src/gui/main/settings_manager.py:119
+msgid "Failed to save settings to file \"{}\"."
+msgstr "将设置保存到文件 \"{}\" 失败。"
+
+#: ../../batcher/src/gui/main/settings_manager.py:147
+msgid "Settings successfully loaded."
+msgstr "设置加载成功。"
+
+#: ../../batcher/src/gui/main/settings_manager.py:158
+msgid "Settings successfully saved to \"{}\"."
+msgstr "设置已成功保存到 \"{}\"。"
+
+#: ../../batcher/src/gui/main/settings_manager.py:173
+msgid "Settings reset."
+msgstr "设置已重置。"
+
+#: ../../batcher/src/gui/main/settings_manager.py:192
+msgid "Are you sure you want to reset settings?"
+msgstr "确定要重置设置吗？"
+
+#: ../../batcher/src/gui/main/settings_manager.py:218
+msgid "Settings successfully saved."
+msgstr "设置已成功保存。"
+
+#: ../../batcher/src/gui/main/settings_manager.py:264
+msgid "Failed to load settings from file \"{}\". Settings must be reset completely."
+msgstr "从文件 \"{}\" 加载设置失败。必须完全重置设置。"
+
+#: ../../batcher/src/gui/main/settings_manager.py:282
+msgid "Load Settings from File"
+msgstr "从文件加载设置"
+
+#: ../../batcher/src/gui/main/settings_manager.py:285
+msgid "Save Settings to File"
+msgstr "将设置保存到文件"
+
+#: ../../batcher/src/gui/main/settings_manager.py:299
+msgid "Load size-related settings"
+msgstr "加载与大小相关的设置"
+
+#: ../../batcher/src/gui/main/settings_manager.py:308
+msgid "JSON file"
+msgstr "JSON 文件"
+
+#: ../../batcher/src/gui/main/settings_manager.py:317
+msgid "Any file"
+msgstr "任何文件"
+
+#: ../../batcher/src/gui/main/settings_manager.py:360
+msgid "If you believe this is an error in the plug-in, you can help fix it by sending a report with the file and the text in the details to one of the sites below"
+msgstr "如果您认为这是插件中的错误，可以通过将文件以及详情中的文本发送到以下任一网站来帮助修复"
+
+#: ../../batcher/src/gui/messages.py:89
+msgid "Oops. Something went wrong."
+msgstr "糟糕，出了点问题。"
+
+#: ../../batcher/src/gui/messages.py:93
+msgid "An unexpected error occurred and the plug-in has to close. Sorry about that!"
+msgstr "发生了意外错误，插件必须关闭。很抱歉！"
+
+#: ../../batcher/src/gui/messages.py:97
+msgid "You can help fix this error by sending a report with the text in the details above to one of the following sites"
+msgstr "您可以通过将上方详情中的文本发送到以下任一网站来帮助修复此错误"
+
+#: ../../batcher/src/gui/messages.py:164
+msgid "Details"
+msgstr "详情"
+
+#: ../../batcher/src/gui/messages.py:178
+msgid "Version of {}: {}"
+msgstr "{} 的版本：{}"
+
+#: ../../batcher/src/gui/messages.py:297
+msgid "Copy details to clipboard"
+msgstr "将详情复制到剪贴板"
+
+#: ../../batcher/src/gui/messages.py:464
+msgid "If you believe this is an error in the plug-in, you can help fix it by sending a report with the text in the details to one of the sites below"
+msgstr "如果您认为这是插件中的错误，可以通过将详情中的文本发送到以下任一网站来帮助修复"
+
+#: ../../batcher/src/gui/messages.py:488 ../../batcher/src/gui/messages.py:499
+#: ../../batcher/src/gui/messages.py:521
+msgid "There was a problem during processing:"
+msgstr "处理过程中出现问题："
+
+#: ../../batcher/src/gui/messages.py:502
+msgid "If you closed an image during processing, do not close it and instead keep it open until the processing is finished successfully.\n\nIf you believe this is an error in the plug-in, you can help fix it by sending a report with the text in the details to one of the sites below"
+msgstr "如果您在处理过程中关闭了图像，请不要关闭它，而是保持其打开状态，直到处理顺利完成。\n\n如果您认为这是插件中的错误，可以通过将详情中的文本发送到以下任一网站来帮助修复"
+
+#: ../../batcher/src/gui/messages.py:519
+msgid "Failed to load image file \"{}\":"
+msgstr "加载图像文件 \"{}\" 失败："
+
+#: ../../batcher/src/gui/messages.py:529
+msgid "Could not export \"{}\" because:"
+msgstr "无法导出 \"{}\"，原因："
+
+#: ../../batcher/src/gui/messages.py:532
+msgid "Could not rename \"{}\" because:"
+msgstr "无法重命名 \"{}\"，原因："
+
+#: ../../batcher/src/gui/messages.py:535
+msgid "Failed to apply action \"{}\" on \"{}\" because:"
+msgstr "在 \"{}\" 上应用操作 \"{}\" 失败，原因："
+
+#: ../../batcher/src/gui/messages.py:538
+msgid "Failed to apply condition \"{}\" on \"{}\" because:"
+msgstr "在 \"{}\" 上应用条件 \"{}\" 失败，原因："
+
+#: ../../batcher/src/gui/messages.py:542
+msgid "Failed to apply action \"{}\" because:"
+msgstr "应用操作 \"{}\" 失败，原因："
+
+#: ../../batcher/src/gui/messages.py:545
+msgid "Failed to apply condition \"{}\" because:"
+msgstr "应用条件 \"{}\" 失败，原因："
+
+#: ../../batcher/src/gui/message_box.py:53
+msgid "Plug-in errors occurred"
+msgstr "插件发生错误"
+
+#: ../../batcher/src/gui/message_box.py:76
+msgid "The plug-in encountered one or more errors."
+msgstr "插件遇到一个或多个错误。"
+
+#: ../../batcher/src/gui/message_box.py:78
+msgid "The errors should not cause crashes, but you should exercise caution nonetheless."
+msgstr "这些错误不应导致崩溃，但您仍应保持谨慎。"
+
+#: ../../batcher/src/gui/message_box.py:82
+msgid "You can help fix these errors by sending a report with the text in the details above to one of the following sites"
+msgstr "您可以通过将上方详情中的文本发送到以下任一网站来帮助修复这些错误"
+
+#: ../../batcher/src/gui/overwrite_chooser.py:82
+msgid "_Apply this choice to all remaining files"
+msgstr "将此选择应用到所有剩余文件(_A)"
+
+#: ../../batcher/src/gui/preview/image.py:186
+msgid "No selection"
+msgstr "无选择"
+
+#: ../../batcher/src/gui/preview/image.py:194
+msgid "Could not preview image"
+msgstr "无法预览图像"
+
+#: ../../batcher/src/gui/preview/image.py:231
+msgid "Preview"
+msgstr "预览"
+
+#: ../../batcher/src/gui/preview/image.py:240
+msgid "Update Automatically"
+msgstr "自动更新"
+
+#: ../../batcher/src/gui/preview/image.py:251
+msgid "Update preview"
+msgstr "更新预览"
+
+#: ../../batcher/src/gui/preview/image.py:284
+msgid "View message"
+msgstr "查看消息"
+
+#: ../../batcher/src/gui/preview/image.py:392
+#: ../../batcher/src/gui/preview/name.py:437
+msgid "Preview completed with errors. See failed actions."
+msgstr "预览完成但有错误。请查看失败的操作。"
+
+#: ../../batcher/src/gui/preview/image.py:400
+msgid "There was a problem with updating the image preview:"
+msgstr "更新图像预览时出现问题："
+
+#: ../../batcher/src/gui/preview/name.py:442
+msgid "There was a problem with updating the list of input layers:"
+msgstr "更新输入图层列表时出现问题："
+
+#: ../../batcher/src/gui/preview/name.py:444
+msgid "There was a problem with updating the list of input images:"
+msgstr "更新输入图像列表时出现问题："
+
+#: ../../batcher/src/gui/utils.py:248
+msgid "Cannot be modified"
+msgstr "无法修改"
+
+#: ../../batcher/src/gui/widgets/dimension_box.py:157
+msgid "Object and property:"
+msgstr "对象与属性："
+
+#: ../../batcher/src/gui/widgets/dimension_box.py:177
+msgid "Edit unit"
+msgstr "编辑单位"
+
+#: ../../batcher/src/gui/widgets/dimension_box.py:331
+msgid "percent from: {}{}"
+msgstr "百分比自：{}{}"
+
+#: ../../batcher/src/gui/widgets/directory_chooser.py:197
+#: ../../batcher/src/gui/widgets/file_chooser.py:52
+msgid "Browse"
+msgstr "浏览"
+
+#: ../../batcher/src/gui/widgets/directory_chooser.py:230
+#: ../../batcher/src/gui/widgets/file_chooser.py:84
+msgid "Select a Folder"
+msgstr "选择文件夹"
+
+#: ../../batcher/src/gui/widgets/file_chooser.py:86
+msgid "Select a File"
+msgstr "选择文件"
+
+#. FOR TRANSLATORS: Think of e.g. "PNG options" when translating this.
+#: ../../batcher/src/gui/widgets/file_format_options_box.py:138
+msgid "{} options"
+msgstr "{} 选项"
+
+#: ../../batcher/src/gui/widgets/file_format_options_box.py:198
+msgid "File format not recognized"
+msgstr "无法识别的文件格式"
+
+#: ../../batcher/src/gui/widgets/file_format_options_box.py:200
+msgid "File format has no options"
+msgstr "文件格式没有选项"
+
+#: ../../batcher/src/gui/widgets/parasite_editor.py:75
+msgid "Flags"
+msgstr "标志"
+
+#: ../../batcher/src/gui/widgets/parasite_editor.py:94
+msgid "Data"
+msgstr "数据"
+
+#: ../../batcher/src/overwrite.py:249
+msgid "A file named \"{}\" already exists in the folder \"{}\"."
+msgstr "文件夹 \"{}\" 中已存在名为 \"{}\" 的文件。"
+
+#: ../../batcher/src/overwrite.py:252
+msgid "A file named \"{}\" already exists."
+msgstr "已存在名为 \"{}\" 的文件。"
+
+#: ../../batcher/src/overwrite.py:257
+msgid "A folder named \"{}\" already exists in the folder \"{}\"."
+msgstr "文件夹 \"{}\" 中已存在名为 \"{}\" 的文件夹。"
+
+#: ../../batcher/src/overwrite.py:260
+msgid "A folder named \"{}\" already exists."
+msgstr "已存在名为 \"{}\" 的文件夹。"
+
+#: ../../batcher/src/overwrite.py:262
+msgid "A file with the same name already exists."
+msgstr "已存在同名文件。"
+
+#: ../../batcher/src/overwrite.py:264
+msgid "Choose how to handle this file."
+msgstr "选择如何处理此文件。"
+
+#: ../../batcher/src/path/validators.py:82
+msgid "Filename is not specified."
+msgstr "未指定文件名。"
+
+#: ../../batcher/src/path/validators.py:84
+msgid "Filename contains invalid characters."
+msgstr "文件名包含无效字符。"
+
+#: ../../batcher/src/path/validators.py:86
+msgid "Filename cannot end with spaces."
+msgstr "文件名不能以空格结尾。"
+
+#: ../../batcher/src/path/validators.py:88
+msgid "Filename cannot end with a period."
+msgstr "文件名不能以句点结尾。"
+
+#: ../../batcher/src/path/validators.py:90
+msgid "\"{}\" is a reserved name that cannot be used in filenames.\n"
+msgstr "\"{}\" 是不能用于文件名的保留名称。\n"
+
+#: ../../batcher/src/path/validators.py:164
+msgid "File path is not specified."
+msgstr "未指定文件路径。"
+
+#: ../../batcher/src/path/validators.py:166
+#: ../../batcher/src/path/validators.py:265
+msgid "Drive letter contains invalid characters."
+msgstr "驱动器盘符包含无效字符。"
+
+#: ../../batcher/src/path/validators.py:168
+msgid "File path contains invalid characters."
+msgstr "文件路径包含无效字符。"
+
+#: ../../batcher/src/path/validators.py:170
+msgid "Path components in the file path cannot end with spaces."
+msgstr "文件路径中的路径组成部分不能以空格结尾。"
+
+#: ../../batcher/src/path/validators.py:172
+msgid "Path components in the file path cannot end with a period."
+msgstr "文件路径中的路径组成部分不能以句点结尾。"
+
+#: ../../batcher/src/path/validators.py:174
+msgid "\"{}\" is a reserved name that cannot be used in file paths.\n"
+msgstr "\"{}\" 是不能用于文件路径的保留名称。\n"
+
+#: ../../batcher/src/path/validators.py:263
+msgid "Directory path is not specified."
+msgstr "未指定目录路径。"
+
+#: ../../batcher/src/path/validators.py:267
+msgid "Directory path contains invalid characters."
+msgstr "目录路径包含无效字符。"
+
+#: ../../batcher/src/path/validators.py:269
+msgid "Path components in the directory path cannot end with spaces."
+msgstr "目录路径中的路径组成部分不能以空格结尾。"
+
+#: ../../batcher/src/path/validators.py:271
+msgid "Path components in the directory path cannot end with a period."
+msgstr "目录路径中的路径组成部分不能以句点结尾。"
+
+#: ../../batcher/src/path/validators.py:273
+msgid "\"{}\" is a reserved name that cannot be used in directory paths.\n"
+msgstr "\"{}\" 是不能用于目录路径的保留名称。\n"
+
+#: ../../batcher/src/path/validators.py:275
+msgid "Specified path is not a directory path."
+msgstr "指定的路径不是目录路径。"
+
+#: ../../batcher/src/path/validators.py:308
+msgid "File extension is not specified."
+msgstr "未指定文件扩展名。"
+
+#: ../../batcher/src/path/validators.py:310
+msgid "File extension contains invalid characters."
+msgstr "文件扩展名包含无效字符。"
+
+#: ../../batcher/src/path/validators.py:312
+msgid "File extension cannot end with spaces."
+msgstr "文件扩展名不能以空格结尾。"
+
+#: ../../batcher/src/path/validators.py:314
+msgid "File extension cannot end with a period."
+msgstr "文件扩展名不能以句点结尾。"
+
+#: ../../batcher/src/placeholders.py:69
+msgid "No layer below current layer (no background)."
+msgstr "当前图层下方没有图层（无背景）。"
+
+#: ../../batcher/src/placeholders.py:77
+msgid "No layer above current layer (no foreground)."
+msgstr "当前图层上方没有图层（无前景）。"
+
+#: ../../batcher/src/placeholders.py:88
+msgid "Image has no layers."
+msgstr "图像没有图层。"
+
+#: ../../batcher/src/placeholders.py:90
+msgid "There is no layer at position {}."
+msgstr "位置 {} 处没有图层。"
+
+#: ../../batcher/src/placeholders.py:149
+msgid "Current Image"
+msgstr "当前图像"
+
+#: ../../batcher/src/placeholders.py:150 ../../batcher/src/placeholders.py:151
+msgid "Current Layer"
+msgstr "当前图层"
+
+#: ../../batcher/src/placeholders.py:158 ../../batcher/src/placeholders.py:171
+msgid "Layer at Position"
+msgstr "某位置的图层"
+
+#: ../../batcher/src/placeholders.py:182
+msgid "All Layers"
+msgstr "所有图层"
+
+#: ../../batcher/src/placeholders.py:183
+msgid "None"
+msgstr "无"
+
+#: ../../batcher/src/placeholders.py:240
+msgid "X-offset"
+msgstr "X 偏移"
+
+#: ../../batcher/src/placeholders.py:241
+msgid "Y-offset"
+msgstr "Y 偏移"
+
+#: ../../batcher/src/plugin_settings.py:37
+#: ../../batcher/src/plugin_settings.py:224
+#: ../../batcher/src/plugin_settings.py:380
+msgid "Run mode"
+msgstr "运行模式"
+
+#: ../../batcher/src/plugin_settings.py:38
+#: ../../batcher/src/plugin_settings.py:225
+#: ../../batcher/src/plugin_settings.py:381
+msgid "The run mode"
+msgstr "运行模式"
+
+#: ../../batcher/src/plugin_settings.py:49
+msgid "Text file containing input files and folders on each line (non-interactive run mode only)"
+msgstr "包含输入文件和文件夹（每行一个）的文本文件（仅限非交互式运行模式）"
+
+#: ../../batcher/src/plugin_settings.py:59
+msgid "Maximum number of input files to process (set to 0 to remove this restriction; non-interactive run mode only)"
+msgstr "要处理的最大输入文件数（设为 0 以移除该限制；仅限非交互式运行模式）"
+
+#: ../../batcher/src/plugin_settings.py:83
+#: ../../batcher/src/plugin_settings.py:249
+msgid "Image filename pattern (empty string = image name)"
+msgstr "图像文件名模式（空字符串 = 图像名称）"
+
+#: ../../batcher/src/plugin_settings.py:91
+#: ../../batcher/src/plugin_settings.py:257
+#: ../../batcher/src/plugin_settings.py:523
+msgid "How to handle conflicting files (non-interactive run mode only)"
+msgstr "如何处理冲突文件（仅限非交互式运行模式）"
+
+#: ../../batcher/src/plugin_settings.py:101
+#: ../../batcher/src/plugin_settings.py:267
+#: ../../batcher/src/plugin_settings.py:392
+#: ../../batcher/src/plugin_settings.py:533
+#: ../../batcher/src/plugin_settings.py:659
+msgid "File with saved settings"
+msgstr "包含已保存设置的文件"
+
+#: ../../batcher/src/plugin_settings.py:102
+#: ../../batcher/src/plugin_settings.py:268
+#: ../../batcher/src/plugin_settings.py:393
+#: ../../batcher/src/plugin_settings.py:534
+#: ../../batcher/src/plugin_settings.py:660
+msgid "File with saved settings (optional)"
+msgstr "包含已保存设置的文件（可选）"
+
+#: ../../batcher/src/plugin_settings.py:146
+#: ../../batcher/src/update/_handlers/update_1_2_10.py:84
+msgid "Keep input images"
+msgstr "保留输入图像"
+
+#: ../../batcher/src/plugin_settings.py:300
+#: ../../batcher/src/plugin_settings.py:574
+#: ../../batcher/src/update/_handlers/update_1_2_10.py:91
+msgid "Display dialog for quick export"
+msgstr "快速导出时显示对话框"
+
+#: ../../batcher/src/plugin_settings.py:515
+msgid "Layer filename pattern (empty string = layer name)"
+msgstr "图层文件名模式（空字符串 = 图层名称）"
+
+#: ../../batcher/src/plugin_settings.py:786
+msgid "Show Original Names"
+msgstr "显示原始名称"
+
+#: ../../batcher/src/plugin_settings.py:829
+msgid "Use a minimum number of decimal places"
+msgstr "使用最小小数位数"
+
+#: ../../batcher/src/plugin_settings.py:837
+msgid "Minimum decimal places"
+msgstr "最小小数位数"
+
+#: ../../batcher/src/plugin_settings.py:882
+msgid "Continue on error"
+msgstr "出错时继续"
+
+#: ../../batcher/src/plugin_settings.py:883
+msgid "Continue processing on error"
+msgstr "出错时继续处理"
+
+#: ../../batcher/src/plugin_settings.py:891
+msgid "Input files and folders"
+msgstr "输入文件和文件夹"
+
+#: ../../batcher/src/plugin_settings.py:911
+#: ../../batcher/src/update/_handlers/update_1_2_10.py:77
+msgid "Close when done"
+msgstr "完成时关闭"
+
+#: ../../batcher/src/pypdb.py:462
+msgid "Drawable"
+msgstr "可绘制对象"
+
+#: ../../batcher/src/pypdb.py:474
+msgid "Merge filter"
+msgstr "合并滤镜"
+
+#: ../../batcher/src/pypdb.py:478
+msgid "Filter name"
+msgstr "滤镜名称"
+
+#: ../../batcher/src/renamer.py:114
+msgid "Examples"
+msgstr "示例"
+
+#: ../../batcher/src/renamer.py:626 ../../batcher/src/renamer.py:643
+msgid "Suppose that the output folder is \"{}\"."
+msgstr "假设输出文件夹是 \"{}\"。"
+
+#: ../../batcher/src/renamer.py:636 ../../batcher/src/renamer.py:653
+msgid "Suppose that the image file path is \"{}\"."
+msgstr "假设图像文件路径是 \"{}\"。"
+
+#. FOR TRANSLATORS: Translate only the "image" part
+#: ../../batcher/src/renamer.py:672
+msgid "image001"
+msgstr "image001"
+
+#: ../../batcher/src/renamer.py:678
+msgid "To continue numbering across folders, use %n."
+msgstr "要在文件夹间继续编号，请使用 %n。"
+
+#: ../../batcher/src/renamer.py:680
+#, python-format
+msgid "To use descending numbers, use %d."
+msgstr "要使用降序编号，请使用 %d。"
+
+#: ../../batcher/src/renamer.py:681
+msgid "Suppose that the number of images is 5:"
+msgstr "假设图像数量为 5："
+
+#: ../../batcher/src/renamer.py:691 ../../batcher/src/renamer.py:760
+msgid "Image name"
+msgstr "图像名称"
+
+#: ../../batcher/src/renamer.py:694
+msgid "Suppose that an image is named \"Image.png\" and the file extension is \"png\"."
+msgstr "假设一个图像名为 \"Image.png\"，文件扩展名为 \"png\"。"
+
+#: ../../batcher/src/renamer.py:699
+msgid "Suppose that an image is named \"Image.jpg\" and the file extension is \"png\"."
+msgstr "假设一个图像名为 \"Image.jpg\"，文件扩展名为 \"png\"。"
+
+#: ../../batcher/src/renamer.py:703
+msgid "Suppose the original image name is \"Image.jpg\" and it was renamed to \"{}\"."
+msgstr "假设原始图像名为 \"Image.jpg\"，并被重命名为 \"{}\"。"
+
+#: ../../batcher/src/renamer.py:714
+msgid "Image path"
+msgstr "图像路径"
+
+#: ../../batcher/src/renamer.py:717
+msgid "Suppose that an image named \"Left\" has parent folders named \"Hands\" and \"Body\"."
+msgstr "假设一个名为 \"Left\" 的图像具有名为 \"Hands\" 和 \"Body\" 的父文件夹。"
+
+#: ../../batcher/src/renamer.py:721
+msgid "Suppose that an image is named \"Left.jpg\" and the file extension is \"png\"."
+msgstr "假设一个图像名为 \"Left.jpg\"，文件扩展名为 \"png\"。"
+
+#: ../../batcher/src/renamer.py:732
+msgid "Layer name"
+msgstr "图层名称"
+
+#: ../../batcher/src/renamer.py:735
+msgid "Suppose that a layer is named \"Frame.png\" and the file extension is \"png\"."
+msgstr "假设一个图层名为 \"Frame.png\"，文件扩展名为 \"png\"。"
+
+#: ../../batcher/src/renamer.py:740
+msgid "Suppose that a layer is named \"Frame.jpg\" and the file extension is \"png\"."
+msgstr "假设一个图层名为 \"Frame.jpg\"，文件扩展名为 \"png\"。"
+
+#: ../../batcher/src/renamer.py:751
+msgid "Full layer name"
+msgstr "完整图层名称"
+
+#: ../../batcher/src/renamer.py:763
+msgid "Suppose that the image is named \"Image.xcf\"."
+msgstr "假设该图像名为 \"Image.xcf\"。"
+
+#: ../../batcher/src/renamer.py:773
+msgid "Layer path"
+msgstr "图层路径"
+
+#: ../../batcher/src/renamer.py:776
+msgid "Suppose that a layer named \"Left\" has parent groups named \"Hands\" and \"Body\"."
+msgstr "假设一个名为 \"Left\" 的图层具有名为 \"Hands\" 和 \"Body\" 的父组。"
+
+#: ../../batcher/src/renamer.py:780
+msgid "Suppose that the layer is named \"Left.jpg\" and the file extension is \"png\"."
+msgstr "假设该图层名为 \"Left.jpg\"，文件扩展名为 \"png\"。"
+
+#: ../../batcher/src/renamer.py:791
+msgid "Image file"
+msgstr "图像文件"
+
+#: ../../batcher/src/renamer.py:811
+msgid "Tags"
+msgstr "标签"
+
+#: ../../batcher/src/renamer.py:814
+msgid "Suppose that a layer has a green color tag."
+msgstr "假设一个图层具有绿色颜色标签。"
+
+#: ../../batcher/src/renamer.py:816
+msgid "You can map a color to another name."
+msgstr "您可以将一种颜色映射到另一个名称。"
+
+#: ../../batcher/src/renamer.py:819
+msgid "Missing tags are ignored."
+msgstr "缺失的标签将被忽略。"
+
+#: ../../batcher/src/renamer.py:829
+msgid "Current date"
+msgstr "当前日期"
+
+#: ../../batcher/src/renamer.py:833
+msgid "Custom date format uses formatting as per the \"strftime\" function in Python."
+msgstr "自定义日期格式使用 Python 中的 \"strftime\" 函数格式。"
+
+#: ../../batcher/src/renamer.py:842 ../../batcher/src/renamer.py:859
+msgid "Attributes"
+msgstr "属性"
+
+#: ../../batcher/src/renamer.py:845
+msgid "Suppose that an image has width and height of 1000 and 500 pixels, respectively,and the current layer has width, height, <i>x</i>-offset and <i>y</i>-offset\nof 1000, 270, 0 and 40 pixels, respectively."
+msgstr "假设一个图像的宽度和高度分别为 1000 和 500 像素，当前图层的宽度、高度、<i>x</i> 偏移和 <i>y</i> 偏移\n分别为 1000、270、0 和 40 像素。"
+
+#: ../../batcher/src/renamer.py:862
+msgid "Suppose that a layer has width, height, <i>x</i>-offset and <i>y</i>-offset\nof 1000, 270, 0 and 40 pixels, respectively,\nand the image has width and height of 1000 and 500 pixels, respectively."
+msgstr "假设一个图层的宽度、高度、<i>x</i> 偏移和 <i>y</i> 偏移\n分别为 1000、270、0 和 40 像素，\n而图像的宽度和高度分别为 1000 和 500 像素。"
+
+#: ../../batcher/src/renamer.py:876 ../../batcher/src/renamer.py:893
+msgid "Replace"
+msgstr "替换"
+
+#: ../../batcher/src/renamer.py:879
+msgid "Suppose that an image is named \"Animal copy #1\"."
+msgstr "假设一个图像名为 \"Animal copy #1\"。"
+
+#: ../../batcher/src/renamer.py:881 ../../batcher/src/renamer.py:898
+msgid "You can use the regular expression syntax as defined in the \"re\" module for Python."
+msgstr "您可以使用 Python 中 \"re\" 模块定义的正则表达式语法。"
+
+#: ../../batcher/src/renamer.py:883 ../../batcher/src/renamer.py:900
+msgid "You can specify the number of replacements and flags as defined in the \"re\" module for Python."
+msgstr "您可以指定 Python 中 \"re\" 模块定义的替换次数和标志。"
+
+#: ../../batcher/src/renamer.py:896
+msgid "Suppose that a layer is named \"Animal copy #1\"."
+msgstr "假设一个图层名为 \"Animal copy #1\"。"
+
+#: ../../batcher/src/update/_handlers/update_1_1.py:196
+msgid "None (Stretch)"
+msgstr "无（拉伸）"
+
+#: ../../batcher/src/update/_handlers/update_1_1.py:197
+msgid "Keep, adjust width"
+msgstr "保持并调整宽度"
+
+#: ../../batcher/src/update/_handlers/update_1_1.py:198
+msgid "Keep, adjust height"
+msgstr "保持并调整高度"
+
+#: ../../batcher/src/update/_handlers/update_1_1.py:199
+msgid "Fit"
+msgstr "适配"
+
+#: ../../batcher/src/update/_handlers/update_1_1.py:200
+msgid "Fit with padding"
+msgstr "带内边距适配"
+
+#: ../../batcher/src/update/_handlers/update_1_1.py:202
+msgid "Aspect ratio"
+msgstr "宽高比"
+
+#: ../../batcher/src/update/_handlers/update_1_1.py:378
+msgid "Resize from edges"
+msgstr "从边缘调整大小"
+
+#: ../../batcher/src/update/_handlers/update_1_1.py:379
+msgid "Resize from position"
+msgstr "从位置调整大小"
+
+#: ../../batcher/src/update/_handlers/update_1_1.py:380
+msgid "Resize to aspect ratio"
+msgstr "调整为宽高比"
+
+#: ../../batcher/src/update/_handlers/update_1_1.py:381
+msgid "Resize to area"
+msgstr "调整到区域"
+
+#: ../../batcher/src/update/_handlers/update_1_1.py:382
+msgid "Resize to layer size"
+msgstr "调整为图层大小"
+
+#: ../../batcher/src/update/_handlers/update_1_2.py:130
+msgid "Merge visible layers and rasterize"
+msgstr "合并可见图层并栅格化"
+
+#: ../../batcher/src/update/_handlers/update_1_2.py:379
+msgid "Output folder for new images"
+msgstr "新图像的输出文件夹"
+
+#: ../../batcher/src/update/_handlers/update_1_2_10.py:126
+msgid "Only if smaller than..."
+msgstr "仅当小于..."
+
+#: ../../batcher/src/update/_handlers/update_1_2_10.py:127
+msgid "Only if larger than..."
+msgstr "仅当大于..."
+
+#: ../../batcher/src/update/_main.py:100
+msgid "Failed to obtain the previous plug-in version."
+msgstr "无法获取以前的插件版本。"
+
+#: ../../batcher/src/update/_main.py:280
+msgid "{} (you may use \"{}\")"
+msgstr "{}（您可以使用 \"{}\"）"
+
+#: ../../batcher/src/update/_main.py:285
+msgid "The following actions or conditions are no longer available and have been removed:\n\n{}"
+msgstr "以下操作或条件已不再可用并被移除：\n\n{}"
+
+#: ../../batcher/src/utils_setting.py:69
+msgid "Settings stored in \"{}\" may be corrupt. This could happen if the file was edited manually. To fix this, save the settings again."
+msgstr "存储在 \"{}\" 中的设置可能已损坏。如果该文件被手动编辑，则可能发生这种情况。要修复此问题，请重新保存设置。"
+
+#: ../../batcher/src/utils_setting.py:73
+msgid " More information: {}"
+msgstr " 更多信息：{}"
+
+#: ../../batcher/src/utils_setting.py:77
+msgid "Settings for this plug-in may be corrupt. To fix this, save the settings again or reset them."
+msgstr "此插件的设置可能已损坏。要修复此问题，请重新保存或重置设置。"
+
+#: ../../batcher/src/utils_setting.py:80
+msgid "More information: {}"
+msgstr "更多信息：{}"
+
+#: ../../batcher/src/utils_setting.py:84
+msgid "Could not locate settings in file \"{}\" in \"{}\"."
+msgstr "在文件夹 \"{}\" 中无法找到文件 \"{}\" 中的设置。"
+
+#: ../../batcher/src/utils_setting.py:87
+msgid "Could not locate settings in \"{}\"."
+msgstr "无法在 \"{}\" 中找到设置。"
